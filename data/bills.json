@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T21:14:31.544Z",
+ "checked_at": "2026-11-30T09:52:27.520Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
@@ -73,7 +73,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-24T08:00:00.000Z",
      "lawDate": "2026-11-23T08:00:00.000Z",
-     "updatedAt": "2026-11-27T00:32:29.485Z",
+     "updatedAt": "2026-11-30T01:30:40.008Z",
      "url": "https://d.parliament.mn/tusul/485c65e8-b4f4-49f0-8fc6-c19db1f5411f",
      "files": [
       {
@@ -320,11 +320,11 @@
      "list": "submitted",
      "name": "ЭД ХӨРӨНГИЙН ЭРХИЙН УЛСЫН БҮРТГЭЛИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
      "type": "Монгол Улсын хууль",
-     "initiator": "УИХ-ын гишүүн Уянга",
+     "initiator": "Монгол Улсын Засгийн газар",
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-09T08:00:00.000Z",
      "lawDate": "2026-11-09T08:00:00.000Z",
-     "updatedAt": "2026-11-26T10:00:05.196Z",
+     "updatedAt": "2026-11-29T18:24:34.565Z",
      "url": "https://d.parliament.mn/tusul/c04e8cc5-38f3-4cc2-a648-a2bd0008b753",
      "files": [
       {
@@ -355,7 +355,7 @@
       {
        "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
        "name": "Хуулийн төсөл өргөн мэдүүлэх.docx",
-       "url": "https://lawforum.parliament.mn/files/18582/?d=1"
+       "url": "https://lawforum.parliament.mn/files/18583/?d=1"
       }
      ]
     },
@@ -1606,7 +1606,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-08-25T10:25:29.069Z",
      "lawDate": "2026-08-27T08:00:00.000Z",
-     "updatedAt": "2026-10-18T22:29:06.813Z",
+     "updatedAt": "2026-11-29T17:02:14.468Z",
      "url": "https://d.parliament.mn/tusul/e2df693e-83cb-4f33-b36a-2e41eace7d1a",
      "files": [
       {
@@ -2520,7 +2520,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-07-01T08:00:00.000Z",
      "lawDate": "2026-07-01T08:00:00.000Z",
-     "updatedAt": "2026-11-06T07:01:01.938Z",
+     "updatedAt": "2026-11-29T23:08:09.944Z",
      "url": "https://d.parliament.mn/tusul/f4160ba4-331d-4465-9bc1-6e85c5770e0d",
      "files": [
       {
@@ -2599,7 +2599,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-07-01T07:40:24.045Z",
      "lawDate": "2026-07-06T08:00:00.000Z",
-     "updatedAt": "2026-09-16T22:55:56.703Z",
+     "updatedAt": "2026-11-30T00:06:06.854Z",
      "url": "https://d.parliament.mn/tusul/aa8c914c-52fd-4bf3-8e2f-a7cec1db52c4",
      "files": [
       {
@@ -12195,8 +12195,57 @@
   },
   "drafting": {
    "title": "Боловсруулж буй төслүүд",
-   "count": 184,
+   "count": 185,
    "items": [
+    {
+     "id": "5a407e0e-ea1f-4b3c-8b02-63c5e3a04766",
+     "list": "drafting",
+     "name": "ЭХ, ЭЦЭГ, ОЛОН ХҮҮХЭДТЭЙ ӨРХ ТОЛГОЙЛСОН ЭХ, ЭЦЭГТ ТЭТГЭМЖ ОЛГОХ ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "УИХ-ын гишүүн НАРАНТУЯА-НАРА",
+     "step": "Боловсруулж буй",
+     "publishDate": "2026-11-27T08:00:00.000Z",
+     "lawDate": "2026-11-27T08:00:00.000Z",
+     "updatedAt": "2026-11-29T20:51:28.406Z",
+     "url": "https://d.parliament.mn/tusul/5a407e0e-ea1f-4b3c-8b02-63c5e3a04766",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
+       "name": "1_Хуулийн _төсөл_L.docx",
+       "url": "https://lawforum.parliament.mn/files/18780/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "3_Үзэл_баримтлал_L.docx",
+       "url": "https://lawforum.parliament.mn/files/18781/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "2_Танилцуулга_дэлгэрэнгүй_L.docx",
+       "url": "https://lawforum.parliament.mn/files/18782/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "2_Танилцуулга_товч_L.docx",
+       "url": "https://lawforum.parliament.mn/files/18783/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "5_Үр_нөлөөний_үнэлгээ_L.docx",
+       "url": "https://lawforum.parliament.mn/files/18784/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "6_Хэрэгжилтийн_үр_дагаврын_үнэлгээ_L.docx",
+       "url": "https://lawforum.parliament.mn/files/18785/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "4_Зардлын_тооцоо_L.docx",
+       "url": "https://lawforum.parliament.mn/files/18786/?d=1"
+      }
+     ]
+    },
     {
      "id": "2f564ce3-5b17-4cfd-8f62-ad311f2e49cc",
      "list": "drafting",
@@ -12206,7 +12255,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-11-27T08:00:00.000Z",
      "lawDate": "2026-11-27T08:00:00.000Z",
-     "updatedAt": "2026-11-28T09:09:26.374Z",
+     "updatedAt": "2026-11-29T18:33:51.557Z",
      "url": "https://d.parliament.mn/tusul/2f564ce3-5b17-4cfd-8f62-ad311f2e49cc",
      "files": [
       {
@@ -12260,7 +12309,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-11-27T08:00:00.000Z",
      "lawDate": "2026-11-27T08:00:00.000Z",
-     "updatedAt": "2026-11-28T09:09:17.645Z",
+     "updatedAt": "2026-11-29T18:34:06.599Z",
      "url": "https://d.parliament.mn/tusul/170891e1-0433-4f3a-aab4-da202898d285",
      "files": [
       {
@@ -12657,7 +12706,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-11-12T08:00:00.000Z",
      "lawDate": "2026-11-12T08:00:00.000Z",
-     "updatedAt": "2026-11-28T23:06:37.121Z",
+     "updatedAt": "2026-11-29T18:35:02.378Z",
      "url": "https://d.parliament.mn/tusul/c88ecfde-4452-46cd-baf5-c9a4abef004c",
      "files": [
       {
@@ -15014,7 +15063,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-04-30T08:00:00.000Z",
      "lawDate": "2026-04-30T08:00:00.000Z",
-     "updatedAt": "2026-07-25T11:18:01.112Z",
+     "updatedAt": "2026-11-30T00:46:29.051Z",
      "url": "https://d.parliament.mn/tusul/4ad1b72d-b5e5-47ec-a809-4c238029ff14",
      "files": [
       {
