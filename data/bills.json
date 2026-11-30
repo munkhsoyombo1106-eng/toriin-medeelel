@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-11-30T09:52:27.520Z",
+ "checked_at": "2026-11-30T21:14:08.831Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
-   "count": 247,
+   "count": 248,
    "items": [
     {
      "id": "8492d9f0-f82b-4868-a8d0-e276557b0024",
@@ -73,7 +73,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-24T08:00:00.000Z",
      "lawDate": "2026-11-23T08:00:00.000Z",
-     "updatedAt": "2026-11-30T01:30:40.008Z",
+     "updatedAt": "2026-11-30T02:18:15.048Z",
      "url": "https://d.parliament.mn/tusul/485c65e8-b4f4-49f0-8fc6-c19db1f5411f",
      "files": [
       {
@@ -199,6 +199,80 @@
        "category": "Өргөн мэдүүлэх -Танилцуулга",
        "name": "3.Факторинг-Товч танилцуулга 2026.09.09.docx",
        "url": "https://lawforum.parliament.mn/files/18713/?d=1"
+      }
+     ]
+    },
+    {
+     "id": "030f1800-b1c3-4639-b80a-62323d948de2",
+     "list": "submitted",
+     "name": "САНХҮҮЖИЛТИЙН ЕРӨНХИЙ ХӨТӨЛБӨР СОЁРХОН БАТЛАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "Монгол Улсын Засгийн газар",
+     "step": null,
+     "publishDate": "2026-11-23T08:00:00.000Z",
+     "lawDate": "2026-11-23T08:00:00.000Z",
+     "updatedAt": "2026-11-30T10:00:07.583Z",
+     "url": "https://d.parliament.mn/tusul/030f1800-b1c3-4639-b80a-62323d948de2",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Хууль санаачлагчийн албан бичиг",
+       "name": "SKM_450i24121017360-1-3.pdf",
+       "url": "https://lawforum.parliament.mn/files/18787/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль санаачлагчийн албан бичиг",
+       "name": "SKM_450i24121017360-14-16.pdf",
+       "url": "https://lawforum.parliament.mn/files/18791/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
+       "name": "SKM_450i24121017360-4.pdf",
+       "url": "https://lawforum.parliament.mn/files/18788/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
+       "name": "SKM_450i24121017360-17-19.pdf",
+       "url": "https://lawforum.parliament.mn/files/18792/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
+       "name": "SKM_450i24121017360-20-22.pdf",
+       "url": "https://lawforum.parliament.mn/files/18793/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "SKM_450i24121017360-5-6.pdf",
+       "url": "https://lawforum.parliament.mn/files/18789/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "SKM_450i24121017360-7-13.pdf",
+       "url": "https://lawforum.parliament.mn/files/18790/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "SKM_450i24121017360-23-39.pdf",
+       "url": "https://lawforum.parliament.mn/files/18794/?d=1"
+      },
+      {
+       "category": "Анхны хэлэлцүүлэг -Төсөлтэй холбоотой судалгаа, үр нөлөөний үнэлгээ, эрх зүйн дүгнэлт /МУИХЧХДТХ/",
+       "name": "SKM_450i24121017360-40-49.pdf",
+       "url": "https://lawforum.parliament.mn/files/18795/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "SKM_450i24121017360-50-58.pdf",
+       "url": "https://lawforum.parliament.mn/files/18796/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Ажлын хэсгийн бүрэлдэхүүн",
+       "name": "SKM_450i24121017360-59.pdf",
+       "url": "https://lawforum.parliament.mn/files/18797/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Өргөн мэдүүлсэн төслийн цахим эх хувь",
+       "name": "SKM_450i24121017360.pdf",
+       "url": "https://lawforum.parliament.mn/files/18798/?d=1"
       }
      ]
     },
@@ -742,7 +816,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-10-13T08:00:00.000Z",
      "lawDate": "2026-10-13T08:00:00.000Z",
-     "updatedAt": "2026-11-24T00:58:55.172Z",
+     "updatedAt": "2026-11-30T02:16:30.923Z",
      "url": "https://d.parliament.mn/tusul/a8e4dd38-7be9-48c9-8fe3-338a2c7e0489",
      "files": [
       {
@@ -12206,7 +12280,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-11-27T08:00:00.000Z",
      "lawDate": "2026-11-27T08:00:00.000Z",
-     "updatedAt": "2026-11-29T20:51:28.406Z",
+     "updatedAt": "2026-11-30T04:40:50.874Z",
      "url": "https://d.parliament.mn/tusul/5a407e0e-ea1f-4b3c-8b02-63c5e3a04766",
      "files": [
       {
@@ -12363,7 +12437,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-11-25T09:00:00.000Z",
      "lawDate": "2026-11-25T08:00:00.000Z",
-     "updatedAt": "2026-11-25T08:31:40.054Z",
+     "updatedAt": "2026-11-30T04:37:14.868Z",
      "url": "https://d.parliament.mn/tusul/434744b8-2636-435d-a8b9-9b67c7e15bdf",
      "files": [
       {
@@ -12407,7 +12481,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-11-25T08:00:00.000Z",
      "lawDate": "2026-11-25T03:00:00.000Z",
-     "updatedAt": "2026-11-28T00:01:09.356Z",
+     "updatedAt": "2026-11-30T04:37:47.067Z",
      "url": "https://d.parliament.mn/tusul/e8a6226d-9dc3-41cb-8e10-f02a1647ae6a",
      "files": [
       {
