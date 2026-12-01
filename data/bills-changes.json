@@ -121,5 +121,72 @@
   "publishDate": "2026-11-23T08:00:00.000Z",
   "kind": "new",
   "step": null
+ },
+ {
+  "detected_at": "2026-12-01T10:59:29.220Z",
+  "id": "63c33448-ddda-4f67-9d2a-5932b881ba87",
+  "name": "ТУСГАЙ ХАМГААЛАЛТТАЙ ГАЗАР НУТГИЙН ТУХАЙ ХУУЛИЙН ШИНЭЧИЛСЭН НАЙРУУЛГЫН ТӨСӨЛ",
+  "initiator": "УИХ-ын гишүүн БАТ-ЭРДЭНЭ",
+  "url": "https://d.parliament.mn/tusul/63c33448-ddda-4f67-9d2a-5932b881ba87",
+  "list": "submitted",
+  "publishDate": "2026-11-30T08:00:00.000Z",
+  "kind": "new",
+  "step": null
+ },
+ {
+  "detected_at": "2026-12-01T10:59:29.220Z",
+  "id": "187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
+  "name": "МӨНГӨ ХҮҮЛЭЛТТЭЙ ТЭМЦЭХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ПҮРЭВДОРЖ",
+  "url": "https://d.parliament.mn/tusul/187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
+  "list": "submitted",
+  "publishDate": "2026-11-27T05:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-01T10:59:29.220Z",
+  "id": "b9745aec-2f70-4942-a5d6-55fee303ddf7",
+  "name": "НОТАРИАТЫН ТУХАЙ ХУУЛЬД НЭМЭЛТ,  ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/b9745aec-2f70-4942-a5d6-55fee303ddf7",
+  "list": "submitted",
+  "publishDate": "2026-11-21T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-01T10:59:29.220Z",
+  "id": "33697992-24dc-4d19-8290-24762abbcfff",
+  "name": "БАНКНЫ ТУХАЙ ХУУЛЬД НЭМЭЛТ  ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн МӨНХТУЛГА",
+  "url": "https://d.parliament.mn/tusul/33697992-24dc-4d19-8290-24762abbcfff",
+  "list": "submitted",
+  "publishDate": "2026-06-05T07:44:55.460Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-01T10:59:29.220Z",
+  "id": "d8982b57-06be-437c-b7b6-ba48af3a148a",
+  "name": "ХОГ ХАЯГДЛЫН ТУХАЙ ХУУЛЬД НЭМЭЛТ,  ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БОЛОРМАА",
+  "url": "https://d.parliament.mn/tusul/d8982b57-06be-437c-b7b6-ba48af3a148a",
+  "list": "drafting",
+  "publishDate": "2026-12-01T03:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-01T10:59:29.220Z",
+  "id": "bceac9f1-7612-4c1c-8d0f-aa0332794c01",
+  "name": "НОТАРИАТЫН ТУХАЙ ХУУЛЬД НЭМЭЛТ,  ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/bceac9f1-7612-4c1c-8d0f-aa0332794c01",
+  "list": "submitted",
+  "publishDate": "2026-11-20T08:00:00.000Z",
+  "kind": "removed",
+  "from_step": "Өргөн баригдсан",
+  "official": null
  }
 ]
