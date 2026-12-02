@@ -188,5 +188,39 @@
   "kind": "removed",
   "from_step": "Өргөн баригдсан",
   "official": null
+ },
+ {
+  "detected_at": "2026-12-02T10:54:24.611Z",
+  "id": "a0cbfd9e-254c-48f9-b034-6f54569007b1",
+  "name": "Төрийн өмчит компанийн талаар баримтлах өмчлөлийн бодлого батлах тухай",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/a0cbfd9e-254c-48f9-b034-6f54569007b1",
+  "list": "submitted",
+  "publishDate": "2026-12-01T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-02T10:54:24.611Z",
+  "id": "c34b6bd9-ea64-4ad5-b9e3-8aae8e28161d",
+  "name": "БАНКНЫ ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БАТ-ЭРДЭНЭ",
+  "url": "https://d.parliament.mn/tusul/c34b6bd9-ea64-4ad5-b9e3-8aae8e28161d",
+  "list": "submitted",
+  "publishDate": "2026-11-30T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-02T10:54:24.611Z",
+  "id": "63c33448-ddda-4f67-9d2a-5932b881ba87",
+  "name": "ТУСГАЙ ХАМГААЛАЛТТАЙ ГАЗАР НУТГИЙН ТУХАЙ ХУУЛИЙН ШИНЭЧИЛСЭН НАЙРУУЛГЫН ТӨСӨЛ",
+  "initiator": "УИХ-ын гишүүн БАТ-ЭРДЭНЭ",
+  "url": "https://d.parliament.mn/tusul/63c33448-ddda-4f67-9d2a-5932b881ba87",
+  "list": "submitted",
+  "publishDate": "2026-11-30T08:00:00.000Z",
+  "kind": "step",
+  "from_step": null,
+  "step": "Өргөн баригдсан"
  }
 ]
