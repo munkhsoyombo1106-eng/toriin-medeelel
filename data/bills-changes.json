@@ -222,5 +222,39 @@
   "kind": "step",
   "from_step": null,
   "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-03T11:02:41.373Z",
+  "id": "74eba39c-d4e6-492a-90a7-cf8311ad0041",
+  "name": "ҮЙЛДВЭРЧНИЙ ЭВЛЭЛҮҮДИЙН ЭРХИЙН ТУХАЙ БНМАУ-ЫН  ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ЭРДЭНЭБАТ",
+  "url": "https://d.parliament.mn/tusul/74eba39c-d4e6-492a-90a7-cf8311ad0041",
+  "list": "drafting",
+  "publishDate": "2026-12-01T08:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-03T11:02:41.373Z",
+  "id": "bd3c26f9-1446-452b-a187-c15c721cfad9",
+  "name": "МОНГОЛ УЛСЫН ИХ ХУРЛЫН СОНГУУЛИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БАТ-ЭРДЭНЭ",
+  "url": "https://d.parliament.mn/tusul/bd3c26f9-1446-452b-a187-c15c721cfad9",
+  "list": "drafting",
+  "publishDate": "2026-12-01T08:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-03T11:02:41.373Z",
+  "id": "3d509d40-7ab9-4fa8-bbc5-3631a8d897c5",
+  "name": "ТУСГАЙ ХАМГААЛАЛТТАЙ ГАЗАР НУТГИЙН ТУХАЙ ХУУЛИЙН ШИНЭЧИЛСЭН НАЙРУУЛГЫН ТӨСӨЛ",
+  "initiator": "УИХ-ын гишүүн БАТ-ЭРДЭНЭ",
+  "url": "https://d.parliament.mn/tusul/3d509d40-7ab9-4fa8-bbc5-3631a8d897c5",
+  "list": "submitted",
+  "publishDate": "2026-08-26T08:00:00.000Z",
+  "kind": "removed",
+  "from_step": "Өргөн баригдсан",
+  "official": null
  }
 ]
