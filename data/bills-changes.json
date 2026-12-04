@@ -256,5 +256,50 @@
   "kind": "removed",
   "from_step": "Өргөн баригдсан",
   "official": null
+ },
+ {
+  "detected_at": "2026-12-04T09:42:51.595Z",
+  "id": "24ba95f2-2bce-483a-8fb7-cac2dc430c54",
+  "name": "ШИНЖЛЭХ УХААН, ТЕХНОЛОГИЙН ТУХАЙ ХУУЛЬД  НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн РЭГДЭЛ",
+  "url": "https://d.parliament.mn/tusul/24ba95f2-2bce-483a-8fb7-cac2dc430c54",
+  "list": "submitted",
+  "publishDate": "2026-12-02T08:00:00.000Z",
+  "kind": "new",
+  "step": null
+ },
+ {
+  "detected_at": "2026-12-04T09:42:51.595Z",
+  "id": "061e810f-291e-417f-9ff2-f6e017516eb6",
+  "name": "Хянан шалгах түр хороо байгуулах тухай",
+  "initiator": "УИХ-ын гишүүн ТҮВШИН",
+  "url": "https://d.parliament.mn/tusul/061e810f-291e-417f-9ff2-f6e017516eb6",
+  "list": "submitted",
+  "publishDate": "2026-12-01T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-04T09:42:51.595Z",
+  "id": "17ef1d36-ea1a-4edf-a97d-e717b8568973",
+  "name": "ЭДИЙН ЗАСГИЙН ТУСГАЙ БҮСИЙН ТУХАЙ  /Шинэчилсэн найруулга/",
+  "initiator": "УИХ-ын гишүүн ГАНХУЯГ",
+  "url": "https://d.parliament.mn/tusul/17ef1d36-ea1a-4edf-a97d-e717b8568973",
+  "list": "submitted",
+  "publishDate": "2026-08-19T08:00:00.000Z",
+  "kind": "step",
+  "from_step": null,
+  "step": "Ажлын хэсэг"
+ },
+ {
+  "detected_at": "2026-12-04T09:42:51.595Z",
+  "id": "c00b3f9b-050d-43ab-a5ba-2e97d97bf72e",
+  "name": "Боловсролын салбарын багш, ажилтныг орон сууцжуулах талаар авах зарим арга хэмжээний тухай",
+  "initiator": "УИХ-ын гишүүн МӨНХТУЯА",
+  "url": "https://d.parliament.mn/tusul/c00b3f9b-050d-43ab-a5ba-2e97d97bf72e",
+  "list": "drafting",
+  "publishDate": "2026-12-03T08:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
  }
 ]
