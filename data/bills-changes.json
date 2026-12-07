@@ -336,5 +336,16 @@
   "kind": "step",
   "from_step": "Өргөн баригдсан",
   "step": "Анхны хэлэлцүүлэг"
+ },
+ {
+  "detected_at": "2026-12-07T21:26:42.583Z",
+  "id": "40d21c57-7424-4749-b6ed-2b32cfaedbd3",
+  "name": "МОНГОЛ УЛСЫН ЕРӨНХИЙЛӨГЧИЙН ТУХАЙ /ШИНЭЧИЛСЭН НАЙРУУЛГА/ ХУУЛИЙН ТӨСӨЛ",
+  "initiator": "УИХ-ын гишүүн ТЭМҮҮЖИН",
+  "url": "https://d.parliament.mn/tusul/40d21c57-7424-4749-b6ed-2b32cfaedbd3",
+  "list": "submitted",
+  "publishDate": "2026-12-04T08:00:00.000Z",
+  "kind": "new",
+  "step": null
  }
 ]
