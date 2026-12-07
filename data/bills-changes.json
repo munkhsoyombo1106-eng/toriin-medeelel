@@ -301,5 +301,40 @@
   "publishDate": "2026-12-03T08:00:00.000Z",
   "kind": "new",
   "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-07T09:50:30.268Z",
+  "id": "85e384a6-dff9-42da-8b24-3f3ad59cab57",
+  "name": "Хянан шалгах түр хороо  байгуулах тухай",
+  "initiator": "УИХ-ын гишүүн НОМТОЙБАЯР",
+  "url": "https://d.parliament.mn/tusul/85e384a6-dff9-42da-8b24-3f3ad59cab57",
+  "list": "submitted",
+  "publishDate": "2026-12-01T01:05:38.817Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-07T09:50:30.268Z",
+  "id": "485c65e8-b4f4-49f0-8fc6-c19db1f5411f",
+  "name": "ҮЛ ХӨДЛӨХ ЭД ХӨРӨНГИЙН АЛБАН ТАТВАРЫН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ГАНБААТАР",
+  "url": "https://d.parliament.mn/tusul/485c65e8-b4f4-49f0-8fc6-c19db1f5411f",
+  "list": "submitted",
+  "publishDate": "2026-11-24T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Хэлэлцэх эсэх"
+ },
+ {
+  "detected_at": "2026-12-07T09:50:30.268Z",
+  "id": "a8e4dd38-7be9-48c9-8fe3-338a2c7e0489",
+  "name": "НИЙТЭЭР ТЭМДЭГЛЭХ БАЯРЫН БОЛОН ТЭМДЭГЛЭЛТ ӨДРҮҮДИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БАТСҮМБЭРЭЛ",
+  "url": "https://d.parliament.mn/tusul/a8e4dd38-7be9-48c9-8fe3-338a2c7e0489",
+  "list": "submitted",
+  "publishDate": "2026-10-13T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Анхны хэлэлцүүлэг"
  }
 ]
