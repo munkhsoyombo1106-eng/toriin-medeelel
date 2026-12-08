@@ -347,5 +347,39 @@
   "publishDate": "2026-12-04T08:00:00.000Z",
   "kind": "new",
   "step": null
+ },
+ {
+  "detected_at": "2026-12-08T20:42:30.715Z",
+  "id": "40d21c57-7424-4749-b6ed-2b32cfaedbd3",
+  "name": "МОНГОЛ УЛСЫН ЕРӨНХИЙЛӨГЧИЙН ТУХАЙ  ХУУЛЬ /ШИНЭЧИЛСЭН НАЙРУУЛГА/-ИЙН ТӨСӨЛ",
+  "initiator": "УИХ-ын гишүүн Narantungalag",
+  "url": "https://d.parliament.mn/tusul/40d21c57-7424-4749-b6ed-2b32cfaedbd3",
+  "list": "submitted",
+  "publishDate": "2026-12-04T08:00:00.000Z",
+  "kind": "step",
+  "from_step": null,
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-08T20:42:30.715Z",
+  "id": "4f74bb82-3431-420c-a794-9583cac521e3",
+  "name": "Монгол Улсын засаг захиргаа, нутаг дэвсгэрийн нэгж, түүний удирдлагын тухай хуульд өөрчлөлт оруулах тухай",
+  "initiator": "УИХ-ын гишүүн БАТБАЯР",
+  "url": "https://d.parliament.mn/tusul/4f74bb82-3431-420c-a794-9583cac521e3",
+  "list": "submitted",
+  "publishDate": "2026-05-14T07:37:48.877Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-08T20:42:30.715Z",
+  "id": "5be6a813-59d9-439d-8119-e8c29a202f79",
+  "name": "ЭРҮҮГИЙН ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ТЭМҮҮЖИН",
+  "url": "https://d.parliament.mn/tusul/5be6a813-59d9-439d-8119-e8c29a202f79",
+  "list": "submitted",
+  "publishDate": "2025-05-29T04:23:42.549Z",
+  "kind": "new",
+  "step": "Хэлэлцэх эсэх"
  }
 ]
