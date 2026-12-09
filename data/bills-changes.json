@@ -381,5 +381,38 @@
   "publishDate": "2025-05-29T04:23:42.549Z",
   "kind": "new",
   "step": "Хэлэлцэх эсэх"
+ },
+ {
+  "detected_at": "2026-12-09T23:37:11.120Z",
+  "id": "f993e286-c38e-4d9a-b283-328a07a7f6bc",
+  "name": "ЭРҮҮГИЙН ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/f993e286-c38e-4d9a-b283-328a07a7f6bc",
+  "list": "submitted",
+  "publishDate": "2026-12-09T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-09T23:37:11.120Z",
+  "id": "1210bcb6-f224-4317-a8c9-f0e71ffd65b8",
+  "name": "АВЛИГЫН ГЭМТ ХЭРГИЙН ХУУЛЬ БУС  ХӨРӨНГИЙГ ХУРААН АВАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/1210bcb6-f224-4317-a8c9-f0e71ffd65b8",
+  "list": "submitted",
+  "publishDate": "2026-11-28T08:00:00.000Z",
+  "kind": "new",
+  "step": null
+ },
+ {
+  "detected_at": "2026-12-09T23:37:11.120Z",
+  "id": "3132bd3b-bc68-4123-9018-effa9a9ea6e8",
+  "name": "УЛСЫН ИХ ХУРЛЫН ЧУУЛГАНЫ ХУРАЛДААНЫ ДЭГИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ТЭМҮҮЖИН",
+  "url": "https://d.parliament.mn/tusul/3132bd3b-bc68-4123-9018-effa9a9ea6e8",
+  "list": "drafting",
+  "publishDate": "2026-12-08T08:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
  }
 ]
