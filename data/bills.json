@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-09T23:37:11.120Z",
+ "checked_at": "2026-12-10T08:56:09.161Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
-   "count": 260,
+   "count": 259,
    "items": [
     {
      "id": "f993e286-c38e-4d9a-b283-328a07a7f6bc",
@@ -78,34 +78,9 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-12-04T08:00:00.000Z",
      "lawDate": "2026-12-04T08:00:00.000Z",
-     "updatedAt": "2026-12-09T06:27:29.083Z",
+     "updatedAt": "2026-12-10T00:40:01.121Z",
      "url": "https://d.parliament.mn/tusul/40d21c57-7424-4749-b6ed-2b32cfaedbd3",
      "files": [
-      {
-       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
-       "name": "Үзэл баримтлал 2026_1.11.20.docx",
-       "url": "https://lawforum.parliament.mn/files/18896/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "Хуулийн төсөл 1130_last.docx",
-       "url": "https://lawforum.parliament.mn/files/18897/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "Дагах хуулийн төсөл 1026 Last.doc",
-       "url": "https://lawforum.parliament.mn/files/18901/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Танилцуулга",
-       "name": "Дэлгэрэнгүй танилцуулга 2026_1.11.20.docx",
-       "url": "https://lawforum.parliament.mn/files/18898/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Танилцуулга",
-       "name": "Товч танилцуулга 2026_1.11.20.docx",
-       "url": "https://lawforum.parliament.mn/files/18899/?d=1"
-      },
       {
        "category": "Өргөн мэдүүлэх -Хууль санаачлагчийн албан бичиг",
        "name": "scan0050.pdf",
@@ -145,6 +120,31 @@
        "category": "Өргөн мэдүүлэх -Бусад",
        "name": "scan0051.pdf",
        "url": "https://lawforum.parliament.mn/files/18910/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "ЕТХШНТ-Дэлгэрэнгүй танилцуулга 2026.11.20.docx",
+       "url": "https://lawforum.parliament.mn/files/28948/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "ЕТХШНТ-Товч танилцуулга 2026.11.20.docx",
+       "url": "https://lawforum.parliament.mn/files/28949/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "ЕТХШНТ-Үзэл баримтлал 2026.11.20.docx",
+       "url": "https://lawforum.parliament.mn/files/28950/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
+       "name": "ЕТХШНТ-Дагах хуулийн төсөл 2026.11.30.doc",
+       "url": "https://lawforum.parliament.mn/files/28951/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
+       "name": "ЕТХШНТ-Хуулийн төсөл 2026_1.11.30.docx",
+       "url": "https://lawforum.parliament.mn/files/28952/?d=1"
       }
      ]
     },
@@ -157,7 +157,7 @@
      "step": null,
      "publishDate": "2026-12-02T08:00:00.000Z",
      "lawDate": "2026-12-02T08:00:00.000Z",
-     "updatedAt": "2026-12-08T19:19:58.589Z",
+     "updatedAt": "2026-12-09T18:18:15.649Z",
      "url": "https://d.parliament.mn/tusul/24ba95f2-2bce-483a-8fb7-cac2dc430c54",
      "files": [
       {
@@ -225,7 +225,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-12-01T08:00:00.000Z",
      "lawDate": "2026-11-30T08:00:00.000Z",
-     "updatedAt": "2026-12-08T21:09:27.007Z",
+     "updatedAt": "2026-12-09T19:11:27.903Z",
      "url": "https://d.parliament.mn/tusul/a0cbfd9e-254c-48f9-b034-6f54569007b1",
      "files": [
       {
@@ -301,6 +301,85 @@
        "category": "Өргөн мэдүүлэх -Өргөн мэдүүлсэн төслийн цахим эх хувь",
        "name": "Цахим эх1.pdf",
        "url": "https://lawforum.parliament.mn/files/18894/?d=1"
+      }
+     ]
+    },
+    {
+     "id": "940f0eb2-09e9-4678-9452-e15456fbe9b3",
+     "list": "submitted",
+     "name": "АВЛИГЫН ГЭМТ ХЭРГИЙН ХУУЛЬ БУС  ХӨРӨНГИЙГ ХУРААН АВАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "Монгол Улсын Засгийн газар",
+     "step": "Өргөн баригдсан",
+     "publishDate": "2026-11-30T08:00:00.000Z",
+     "lawDate": "2026-11-30T08:00:00.000Z",
+     "updatedAt": "2026-12-09T18:31:38.595Z",
+     "url": "https://d.parliament.mn/tusul/940f0eb2-09e9-4678-9452-e15456fbe9b3",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
+       "name": "1. Авлигын гэмт хэргийн хууль бус хөрөнгийг хураан авах тухай.docx",
+       "url": "https://lawforum.parliament.mn/files/18966/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
+       "name": "2. Хамт өргөн мэдүүлсэн хуулийн төслүүд.docx",
+       "url": "https://lawforum.parliament.mn/files/18967/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "3. Үзэл баримтлал.pdf",
+       "url": "https://lawforum.parliament.mn/files/18968/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "4. Дэлгэрэнгүй танилцуулга.docx",
+       "url": "https://lawforum.parliament.mn/files/18969/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "5. Товч танилцуулга.docx",
+       "url": "https://lawforum.parliament.mn/files/18970/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "6. Тандан судалгаа.pdf",
+       "url": "https://lawforum.parliament.mn/files/18971/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "7. Хэрэгжилтийн үр дагаврын үнэлгээ.pdf",
+       "url": "https://lawforum.parliament.mn/files/18972/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "8. Зардлын тооцоо.pdf",
+       "url": "https://lawforum.parliament.mn/files/18973/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "9. Төслийн үр нөлөөний үнэлгээ.pdf",
+       "url": "https://lawforum.parliament.mn/files/18974/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "10. харьцуулсан судалгаа.pdf",
+       "url": "https://lawforum.parliament.mn/files/18975/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "11. Эрүүгийн хуулийн 22 дугаар зүйлийн судалгаа.pdf",
+       "url": "https://lawforum.parliament.mn/files/18976/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "12. Эрүүгийн хуулийн зарим зохицуулалтын хэрэгжилтийн үр дагаврын үнэлгээ.pdf",
+       "url": "https://lawforum.parliament.mn/files/18977/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "13. Саналын товьёо.docx",
+       "url": "https://lawforum.parliament.mn/files/18978/?d=1"
       }
      ]
     },
@@ -438,85 +517,6 @@
      ]
     },
     {
-     "id": "1210bcb6-f224-4317-a8c9-f0e71ffd65b8",
-     "list": "submitted",
-     "name": "АВЛИГЫН ГЭМТ ХЭРГИЙН ХУУЛЬ БУС  ХӨРӨНГИЙГ ХУРААН АВАХ ТУХАЙ",
-     "type": "Монгол Улсын хууль",
-     "initiator": "Монгол Улсын Засгийн газар",
-     "step": null,
-     "publishDate": "2026-11-28T08:00:00.000Z",
-     "lawDate": "2026-11-28T08:00:00.000Z",
-     "updatedAt": "2026-12-09T10:00:11.385Z",
-     "url": "https://d.parliament.mn/tusul/1210bcb6-f224-4317-a8c9-f0e71ffd65b8",
-     "files": [
-      {
-       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
-       "name": "1. Авлигын гэмт хэргийн хууль бус хөрөнгийг хураан авах тухай.docx",
-       "url": "https://lawforum.parliament.mn/files/18932/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "2. Хамт өргөн мэдүүлсэн хуулийн төслүүд.docx",
-       "url": "https://lawforum.parliament.mn/files/18933/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
-       "name": "3. Үзэл баримтлал.pdf",
-       "url": "https://lawforum.parliament.mn/files/18934/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Танилцуулга",
-       "name": "4. Дэлгэрэнгүй танилцуулга.docx",
-       "url": "https://lawforum.parliament.mn/files/18935/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Танилцуулга",
-       "name": "5. Товч танилцуулга.docx",
-       "url": "https://lawforum.parliament.mn/files/18936/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
-       "name": "6. Тандан судалгаа.pdf",
-       "url": "https://lawforum.parliament.mn/files/18937/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
-       "name": "7. Хэрэгжилтийн үр дагаврын үнэлгээ.pdf",
-       "url": "https://lawforum.parliament.mn/files/18938/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
-       "name": "8. Зардлын тооцоо.pdf",
-       "url": "https://lawforum.parliament.mn/files/18939/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "9. Төслийн үр нөлөөний үнэлгээ.pdf",
-       "url": "https://lawforum.parliament.mn/files/18940/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "10. харьцуулсан судалгаа.pdf",
-       "url": "https://lawforum.parliament.mn/files/18941/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "11. Эрүүгийн хуулийн 22 дугаар зүйлийн судалгаа.pdf",
-       "url": "https://lawforum.parliament.mn/files/18942/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "12. Эрүүгийн хуулийн зарим зохицуулалтын хэрэгжилтийн үр дагаврын үнэлгээ.pdf",
-       "url": "https://lawforum.parliament.mn/files/18943/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "13. Саналын товьёо.docx",
-       "url": "https://lawforum.parliament.mn/files/18944/?d=1"
-      }
-     ]
-    },
-    {
      "id": "187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
      "list": "submitted",
      "name": "МӨНГӨ ХҮҮЛЭЛТТЭЙ ТЭМЦЭХ ТУХАЙ",
@@ -525,7 +525,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-27T05:00:00.000Z",
      "lawDate": "2026-11-27T05:00:00.000Z",
-     "updatedAt": "2026-12-09T01:13:19.296Z",
+     "updatedAt": "2026-12-09T18:58:17.701Z",
      "url": "https://d.parliament.mn/tusul/187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
      "files": [
       {
@@ -628,7 +628,7 @@
      "step": "Хэлэлцэх эсэх",
      "publishDate": "2026-11-24T08:00:00.000Z",
      "lawDate": "2026-11-23T08:00:00.000Z",
-     "updatedAt": "2026-12-07T00:46:01.950Z",
+     "updatedAt": "2026-12-09T17:59:53.957Z",
      "url": "https://d.parliament.mn/tusul/485c65e8-b4f4-49f0-8fc6-c19db1f5411f",
      "files": [
       {
@@ -770,8 +770,8 @@
      "initiator": "Монгол Улсын Засгийн газар",
      "step": null,
      "publishDate": "2026-11-23T08:00:00.000Z",
-     "lawDate": "2026-11-23T08:00:00.000Z",
-     "updatedAt": "2026-11-30T21:57:26.922Z",
+     "lawDate": "2026-11-24T00:52:01.150Z",
+     "updatedAt": "2026-12-09T16:52:09.348Z",
      "url": "https://d.parliament.mn/tusul/030f1800-b1c3-4639-b80a-62323d948de2",
      "files": [
       {
@@ -1194,7 +1194,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-10-24T08:00:00.000Z",
      "lawDate": "2026-10-24T08:00:00.000Z",
-     "updatedAt": "2026-12-07T18:28:42.291Z",
+     "updatedAt": "2026-12-09T21:44:00.907Z",
      "url": "https://d.parliament.mn/tusul/11a5f52c-926b-46b4-bae5-41c65681dddc",
      "files": [
       {
@@ -1670,7 +1670,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-09-28T08:00:00.000Z",
      "lawDate": "2026-09-28T08:00:00.000Z",
-     "updatedAt": "2026-12-08T23:41:25.452Z",
+     "updatedAt": "2026-12-09T19:17:06.396Z",
      "url": "https://d.parliament.mn/tusul/0fce14fa-ec41-4412-92fe-6b1e754b5948",
      "files": [
       {
@@ -1756,7 +1756,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-09-11T08:00:00.000Z",
      "lawDate": "2026-09-11T08:00:00.000Z",
-     "updatedAt": "2026-11-26T23:49:03.667Z",
+     "updatedAt": "2026-12-09T18:03:01.125Z",
      "url": "https://d.parliament.mn/tusul/9fc73f2c-cd0a-4004-bb46-38bde21358c8",
      "files": [
       {
@@ -2479,7 +2479,7 @@
      "step": "Эцсийн хэлэлцүүлэг",
      "publishDate": "2026-08-20T08:00:00.000Z",
      "lawDate": "2026-08-20T08:00:00.000Z",
-     "updatedAt": "2026-11-29T02:30:11.525Z",
+     "updatedAt": "2026-12-09T16:07:00.332Z",
      "url": "https://d.parliament.mn/tusul/8be4c112-13df-41de-9b64-252527e2784b",
      "files": [
       {
@@ -2709,7 +2709,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-07-23T08:00:00.000Z",
      "lawDate": "2026-07-23T08:00:00.000Z",
-     "updatedAt": "2026-12-08T23:41:03.786Z",
+     "updatedAt": "2026-12-09T18:03:52.559Z",
      "url": "https://d.parliament.mn/tusul/de6be276-02f3-45ba-b51b-05806b3f1ff3",
      "files": [
       {
@@ -3255,10 +3255,10 @@
      "name": "НИЙГМИЙН ХАЛАМЖИЙН ТУХАЙ",
      "type": "Монгол Улсын хууль",
      "initiator": "Монгол Улсын Засгийн газар",
-     "step": "Хэлэлцэх эсэх",
+     "step": "Анхны хэлэлцүүлэг",
      "publishDate": "2026-07-01T02:12:38.562Z",
      "lawDate": "2026-07-02T08:00:00.000Z",
-     "updatedAt": "2026-11-10T23:11:25.294Z",
+     "updatedAt": "2026-12-09T18:24:37.417Z",
      "url": "https://d.parliament.mn/tusul/10ff6da1-380c-4816-a817-b7acf35e2c18",
      "files": [
       {
@@ -4013,55 +4013,6 @@
        "category": "Хэлэлцэх эсэх -УИХД-ын захирамж, Байнгын хорооны тогтоолоор байгуулагдсан ажлын хэсгийн бүрэлдэхүүн",
        "name": "УИХД-ын захирамж 2026 311.pdf",
        "url": "https://lawforum.parliament.mn/files/18666/?d=1"
-      }
-     ]
-    },
-    {
-     "id": "932541a2-aa90-46db-b660-4673fd99ec7c",
-     "list": "submitted",
-     "name": "Асуудал зөвшилцөх тухай",
-     "type": "Монгол Улсын хууль",
-     "initiator": "Монгол Улсын Засгийн газар",
-     "step": null,
-     "publishDate": "2026-06-11T08:00:00.000Z",
-     "lawDate": "2026-06-12T08:00:00.000Z",
-     "updatedAt": "2026-06-23T10:00:04.744Z",
-     "url": "https://d.parliament.mn/tusul/932541a2-aa90-46db-b660-4673fd99ec7c",
-     "files": [
-      {
-       "category": "Өргөн мэдүүлэх -Хууль санаачлагчийн албан бичиг",
-       "name": "хууль-санаачлагчийн-албан-бичиг.pdf",
-       "url": "https://lawforum.parliament.mn/files/17547/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
-       "name": "конвенц :монгол:.pdf.pdf",
-       "url": "https://lawforum.parliament.mn/files/17548/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
-       "name": "конвенц :англи:..pdf.pdf",
-       "url": "https://lawforum.parliament.mn/files/17549/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Танилцуулга",
-       "name": "танилцуулга.pdf",
-       "url": "https://lawforum.parliament.mn/files/17550/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
-       "name": "конвенцын-үр-дагавар.pdf",
-       "url": "https://lawforum.parliament.mn/files/17551/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Ажлын хэсгийн бүрэлдэхүүн",
-       "name": "ажлын хэсэг.pdf",
-       "url": "https://lawforum.parliament.mn/files/17552/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Өргөн мэдүүлсэн төслийн цахим эх хувь",
-       "name": "эвлэрүүлэн зуучлах.pdf",
-       "url": "https://lawforum.parliament.mn/files/17553/?d=1"
       }
      ]
     },
@@ -5046,7 +4997,7 @@
      "step": "Ажлын хэсэг",
      "publishDate": "2026-05-25T07:00:00.000Z",
      "lawDate": "2026-05-24T08:00:00.000Z",
-     "updatedAt": "2026-12-08T22:47:31.884Z",
+     "updatedAt": "2026-12-09T22:04:39.924Z",
      "url": "https://d.parliament.mn/tusul/bb2bab72-6342-4365-a044-caf959c5965a",
      "files": [
       {
@@ -6341,7 +6292,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-03-18T05:35:20.148Z",
      "lawDate": "2026-03-18T08:00:00.000Z",
-     "updatedAt": "2026-11-08T21:32:56.745Z",
+     "updatedAt": "2026-12-10T00:30:11.849Z",
      "url": "https://d.parliament.mn/tusul/d7a82659-b7a2-4d40-99f6-6f01296c3fed",
      "files": [
       {
@@ -12982,7 +12933,7 @@
   },
   "drafting": {
    "title": "Боловсруулж буй төслүүд",
-   "count": 190,
+   "count": 191,
    "items": [
     {
      "id": "3132bd3b-bc68-4123-9018-effa9a9ea6e8",
@@ -13203,7 +13154,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-11-27T08:00:00.000Z",
      "lawDate": "2026-11-27T08:00:00.000Z",
-     "updatedAt": "2026-12-08T19:15:55.074Z",
+     "updatedAt": "2026-12-09T23:39:52.339Z",
      "url": "https://d.parliament.mn/tusul/5a407e0e-ea1f-4b3c-8b02-63c5e3a04766",
      "files": [
       {
@@ -13502,7 +13453,7 @@
      "step": null,
      "publishDate": "2026-11-19T08:00:00.000Z",
      "lawDate": "2026-11-19T08:00:00.000Z",
-     "updatedAt": "2026-12-08T02:29:01.177Z",
+     "updatedAt": "2026-12-09T16:01:27.317Z",
      "url": "https://d.parliament.mn/tusul/c007ba0c-f5c0-4da2-9359-15083e98c40c",
      "files": [
       {
@@ -13958,7 +13909,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-10-29T08:00:00.000Z",
      "lawDate": "2026-10-30T08:00:00.000Z",
-     "updatedAt": "2026-12-08T02:07:19.161Z",
+     "updatedAt": "2026-12-09T16:02:34.412Z",
      "url": "https://d.parliament.mn/tusul/183a9411-0e50-4f6d-a80a-004a7b7279be",
      "files": [
       {
@@ -14111,6 +14062,60 @@
        "category": "Өргөн мэдүүлэх -Танилцуулга",
        "name": "3.Amitny_tovch_taniltsuulga_JZoljargal_26.docx",
        "url": "https://lawforum.parliament.mn/files/18416/?d=1"
+      }
+     ]
+    },
+    {
+     "id": "ad528c2d-b349-4b1f-acea-a3970156f3e2",
+     "list": "drafting",
+     "name": "ЗЭЭЛИЙН ХҮҮГИЙН ДЭЭД ХЯЗГААР ТОГТООХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "УИХ-ын гишүүн БАТ-ЭРДЭНЭ",
+     "step": "Боловсруулж буй",
+     "publishDate": "2026-10-09T08:00:00.000Z",
+     "lawDate": "2026-10-09T08:00:00.000Z",
+     "updatedAt": "2026-12-09T18:30:47.639Z",
+     "url": "https://d.parliament.mn/tusul/ad528c2d-b349-4b1f-acea-a3970156f3e2",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "02. Дагалдах хуулийн төслүүд.docx",
+       "url": "https://lawforum.parliament.mn/files/18945/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "03. Үзэл баримтлал.docx",
+       "url": "https://lawforum.parliament.mn/files/18946/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "04. Танилцуулга.docx",
+       "url": "https://lawforum.parliament.mn/files/18947/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "05. Дэлгэрэнгүй танилцуулга.docx",
+       "url": "https://lawforum.parliament.mn/files/18948/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "06. Судалгааны ажил.docx",
+       "url": "https://lawforum.parliament.mn/files/18949/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "07. Зардлын тооцоо.docx",
+       "url": "https://lawforum.parliament.mn/files/18950/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "08. Хэрэгжилтийн үр дагаврын үнэлгээ.docx",
+       "url": "https://lawforum.parliament.mn/files/18951/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "09. Үр нөлөөний үнэлгээ.docx",
+       "url": "https://lawforum.parliament.mn/files/18952/?d=1"
       }
      ]
     },
@@ -14518,7 +14523,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-09-11T08:00:00.000Z",
      "lawDate": "2026-09-11T08:00:00.000Z",
-     "updatedAt": "2026-12-07T00:44:59.169Z",
+     "updatedAt": "2026-12-09T16:03:46.008Z",
      "url": "https://d.parliament.mn/tusul/c21ba094-9bec-407a-bc73-c125c29a0d21",
      "files": [
       {
@@ -15328,7 +15333,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-06-15T08:00:00.000Z",
      "lawDate": "2026-06-15T08:00:00.000Z",
-     "updatedAt": "2026-12-08T16:52:32.952Z",
+     "updatedAt": "2026-12-09T16:05:03.357Z",
      "url": "https://d.parliament.mn/tusul/e645d84a-1d0b-4604-b0e1-dc78dcb8ab51",
      "files": [
       {
@@ -15997,7 +16002,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-05-07T08:00:00.000Z",
      "lawDate": "2026-05-07T08:00:00.000Z",
-     "updatedAt": "2026-11-05T00:30:51.822Z",
+     "updatedAt": "2026-12-09T23:27:08.638Z",
      "url": "https://d.parliament.mn/tusul/7692ebd5-3efd-4bec-ad7f-cfde4451f5d2",
      "files": [
       {

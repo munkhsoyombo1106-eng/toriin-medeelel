@@ -414,5 +414,63 @@
   "publishDate": "2026-12-08T08:00:00.000Z",
   "kind": "new",
   "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-10T08:56:09.161Z",
+  "id": "940f0eb2-09e9-4678-9452-e15456fbe9b3",
+  "name": "АВЛИГЫН ГЭМТ ХЭРГИЙН ХУУЛЬ БУС  ХӨРӨНГИЙГ ХУРААН АВАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/940f0eb2-09e9-4678-9452-e15456fbe9b3",
+  "list": "submitted",
+  "publishDate": "2026-11-30T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-10T08:56:09.161Z",
+  "id": "10ff6da1-380c-4816-a817-b7acf35e2c18",
+  "name": "НИЙГМИЙН ХАЛАМЖИЙН ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/10ff6da1-380c-4816-a817-b7acf35e2c18",
+  "list": "submitted",
+  "publishDate": "2026-07-01T02:12:38.562Z",
+  "kind": "step",
+  "from_step": "Хэлэлцэх эсэх",
+  "step": "Анхны хэлэлцүүлэг"
+ },
+ {
+  "detected_at": "2026-12-10T08:56:09.161Z",
+  "id": "ad528c2d-b349-4b1f-acea-a3970156f3e2",
+  "name": "ЗЭЭЛИЙН ХҮҮГИЙН ДЭЭД ХЯЗГААР ТОГТООХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БАТ-ЭРДЭНЭ",
+  "url": "https://d.parliament.mn/tusul/ad528c2d-b349-4b1f-acea-a3970156f3e2",
+  "list": "drafting",
+  "publishDate": "2026-10-09T08:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-10T08:56:09.161Z",
+  "id": "1210bcb6-f224-4317-a8c9-f0e71ffd65b8",
+  "name": "АВЛИГЫН ГЭМТ ХЭРГИЙН ХУУЛЬ БУС  ХӨРӨНГИЙГ ХУРААН АВАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/1210bcb6-f224-4317-a8c9-f0e71ffd65b8",
+  "list": "submitted",
+  "publishDate": "2026-11-28T08:00:00.000Z",
+  "kind": "removed",
+  "from_step": null,
+  "official": null
+ },
+ {
+  "detected_at": "2026-12-10T08:56:09.161Z",
+  "id": "932541a2-aa90-46db-b660-4673fd99ec7c",
+  "name": "Асуудал зөвшилцөх тухай",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/932541a2-aa90-46db-b660-4673fd99ec7c",
+  "list": "submitted",
+  "publishDate": "2026-06-11T08:00:00.000Z",
+  "kind": "removed",
+  "from_step": null,
+  "official": null
  }
 ]
