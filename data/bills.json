@@ -1,10 +1,44 @@
 {
- "checked_at": "2026-12-10T08:56:09.161Z",
+ "checked_at": "2026-12-11T01:48:53.077Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
-   "count": 259,
+   "count": 260,
    "items": [
+    {
+     "id": "7443f2a7-8dd1-4173-bdfa-0927560f8809",
+     "list": "submitted",
+     "name": "МОНГОЛ УЛСЫН ИХ ХУРЛЫН ЧУУЛГАНЫ ХУРАЛДААНЫ ДЭГИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "УИХ-ын гишүүн ТЭМҮҮЖИН",
+     "step": "Өргөн баригдсан",
+     "publishDate": "2026-12-10T08:00:00.000Z",
+     "lawDate": "2026-12-10T08:00:00.000Z",
+     "updatedAt": "2026-12-10T17:00:27.244Z",
+     "url": "https://d.parliament.mn/tusul/7443f2a7-8dd1-4173-bdfa-0927560f8809",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
+       "name": "УИХДТХНОТ - Төсөл.docx",
+       "url": "https://lawforum.parliament.mn/files/28956/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "УИХДТХНОТ - Үзэл баримтлал.docx",
+       "url": "https://lawforum.parliament.mn/files/28957/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "УИХДТХНОТ_Дэлгэрэнгүй_танилцуулга.docx",
+       "url": "https://lawforum.parliament.mn/files/28958/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "УИХДТХНОТ - Товч танилцуулга.docx",
+       "url": "https://lawforum.parliament.mn/files/28959/?d=1"
+      }
+     ]
+    },
     {
      "id": "f993e286-c38e-4d9a-b283-328a07a7f6bc",
      "list": "submitted",
@@ -525,7 +559,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-27T05:00:00.000Z",
      "lawDate": "2026-11-27T05:00:00.000Z",
-     "updatedAt": "2026-12-09T18:58:17.701Z",
+     "updatedAt": "2026-12-10T08:50:12.878Z",
      "url": "https://d.parliament.mn/tusul/187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
      "files": [
       {
@@ -6292,7 +6326,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-03-18T05:35:20.148Z",
      "lawDate": "2026-03-18T08:00:00.000Z",
-     "updatedAt": "2026-12-10T00:30:11.849Z",
+     "updatedAt": "2026-12-10T17:46:02.066Z",
      "url": "https://d.parliament.mn/tusul/d7a82659-b7a2-4d40-99f6-6f01296c3fed",
      "files": [
       {
@@ -14074,7 +14108,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-10-09T08:00:00.000Z",
      "lawDate": "2026-10-09T08:00:00.000Z",
-     "updatedAt": "2026-12-09T18:30:47.639Z",
+     "updatedAt": "2026-12-10T02:00:40.137Z",
      "url": "https://d.parliament.mn/tusul/ad528c2d-b349-4b1f-acea-a3970156f3e2",
      "files": [
       {
@@ -17081,7 +17115,7 @@
      "step": null,
      "publishDate": "2026-02-25T08:00:00.000Z",
      "lawDate": "2026-02-25T08:00:00.000Z",
-     "updatedAt": "2026-12-01T02:34:20.912Z",
+     "updatedAt": "2026-12-10T06:09:16.252Z",
      "url": "https://d.parliament.mn/tusul/1b66bb01-5e66-4c57-8c40-e25c65e0e65e",
      "files": [
       {

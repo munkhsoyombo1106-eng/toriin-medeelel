@@ -472,5 +472,16 @@
   "kind": "removed",
   "from_step": null,
   "official": null
+ },
+ {
+  "detected_at": "2026-12-11T01:48:53.077Z",
+  "id": "7443f2a7-8dd1-4173-bdfa-0927560f8809",
+  "name": "МОНГОЛ УЛСЫН ИХ ХУРЛЫН ЧУУЛГАНЫ ХУРАЛДААНЫ ДЭГИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ТЭМҮҮЖИН",
+  "url": "https://d.parliament.mn/tusul/7443f2a7-8dd1-4173-bdfa-0927560f8809",
+  "list": "submitted",
+  "publishDate": "2026-12-10T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
  }
 ]
