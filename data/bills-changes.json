@@ -483,5 +483,134 @@
   "publishDate": "2026-12-10T08:00:00.000Z",
   "kind": "new",
   "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "447a4b0d-742e-46aa-ba80-7332e06bfe60",
+  "name": "ОЮУ ТОЛГОЙ ОРДООС 2027 ОНД МОНГОЛЫН ТАЛД НОГДОХ  ҮР ӨГӨӨЖИЙГ ИРГЭДЭД ХҮРТЭЭХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/447a4b0d-742e-46aa-ba80-7332e06bfe60",
+  "list": "submitted",
+  "publishDate": "2026-12-10T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "cbf18f7b-e3aa-4768-91f4-d63c694bcba6",
+  "name": "ОНЦГОЙ АЛБАН ТАТВАРЫН ТУХАЙ ХУУЛЬД  НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/cbf18f7b-e3aa-4768-91f4-d63c694bcba6",
+  "list": "submitted",
+  "publishDate": "2026-12-09T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "a8e4dd38-7be9-48c9-8fe3-338a2c7e0489",
+  "name": "НИЙТЭЭР ТЭМДЭГЛЭХ БАЯРЫН БОЛОН ТЭМДЭГЛЭЛТ ӨДРҮҮДИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БАТСҮМБЭРЭЛ",
+  "url": "https://d.parliament.mn/tusul/a8e4dd38-7be9-48c9-8fe3-338a2c7e0489",
+  "list": "submitted",
+  "publishDate": "2026-10-13T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Анхны хэлэлцүүлэг",
+  "step": "Эцсийн хэлэлцүүлэг"
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "0fce14fa-ec41-4412-92fe-6b1e754b5948",
+  "name": "ТӨСВИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ,  ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ЦЭНГҮҮН",
+  "url": "https://d.parliament.mn/tusul/0fce14fa-ec41-4412-92fe-6b1e754b5948",
+  "list": "submitted",
+  "publishDate": "2026-09-28T08:00:00.000Z",
+  "kind": "official",
+  "step": "Өргөн баригдсан",
+  "official": {
+   "status": "passed",
+   "issue": "№46(1441)",
+   "issue_date": "2026-12-10",
+   "issue_url": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-no46-1441",
+   "doc_date": "2026-11-13",
+   "ambiguous": true
+  }
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "e2ce7745-9966-414d-bd53-e9df85b4e2d2",
+  "name": "МОНГОЛ УЛСЫН 2027 ОНЫ ТӨСВИЙН ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/e2ce7745-9966-414d-bd53-e9df85b4e2d2",
+  "list": "submitted",
+  "publishDate": "2026-08-30T08:00:00.000Z",
+  "kind": "official",
+  "step": "Батлах",
+  "official": {
+   "status": "passed",
+   "issue": "№46(1441)",
+   "issue_date": "2026-12-10",
+   "issue_url": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-no46-1441",
+   "doc_date": "2026-11-13",
+   "ambiguous": false
+  }
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "4a95315c-4224-49dd-a9af-64287c269122",
+  "name": "МОНГОЛ УЛСЫН НЭГДСЭН ТӨСВИЙН 2027 ОНЫ ТӨСВИЙН  ХҮРЭЭНИЙ МЭДЭГДЭЛ, 2028-2029 ОНЫ ТӨСВИЙН ТӨСӨӨЛЛИЙН  ТУХАЙ ХУУЛЬД ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/4a95315c-4224-49dd-a9af-64287c269122",
+  "list": "submitted",
+  "publishDate": "2026-08-30T08:00:00.000Z",
+  "kind": "official",
+  "step": "Өргөн баригдсан",
+  "official": {
+   "status": "passed",
+   "issue": "№46(1441)",
+   "issue_date": "2026-12-10",
+   "issue_url": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-no46-1441",
+   "doc_date": "2026-11-13",
+   "ambiguous": true
+  }
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "8d1c248e-4dc2-4827-9589-d2de7a5a6068",
+  "name": "AЖ АХУЙН НЭГЖИЙН ОРЛОГЫН АЛБАН ТАТВАРЫН ТУХАЙ ХУУЛЬД  НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/8d1c248e-4dc2-4827-9589-d2de7a5a6068",
+  "list": "submitted",
+  "publishDate": "2025-12-30T00:44:54.310Z",
+  "kind": "official",
+  "step": "Өргөн баригдсан",
+  "official": {
+   "status": "passed",
+   "issue": "№46(1441)",
+   "issue_date": "2026-12-10",
+   "issue_url": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-no46-1441",
+   "doc_date": "2026-11-13",
+   "ambiguous": true
+  }
+ },
+ {
+  "detected_at": "2026-12-11T10:28:10.927Z",
+  "id": "91905a54-d84b-4536-b393-6deadc099ddc",
+  "name": "ТӨСВИЙН ТОГТВОРТОЙ БАЙДЛЫН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/91905a54-d84b-4536-b393-6deadc099ddc",
+  "list": "submitted",
+  "publishDate": "2025-07-02T08:00:00.000Z",
+  "kind": "official",
+  "step": "Батлах.",
+  "official": {
+   "status": "passed",
+   "issue": "№46(1441)",
+   "issue_date": "2026-12-10",
+   "issue_url": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-no46-1441",
+   "doc_date": "2026-11-13",
+   "ambiguous": true
+  }
  }
 ]
