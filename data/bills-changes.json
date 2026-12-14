@@ -612,5 +612,16 @@
    "doc_date": "2026-11-13",
    "ambiguous": true
   }
+ },
+ {
+  "detected_at": "2026-12-14T09:02:18.800Z",
+  "id": "a63e51cb-0ca5-41f0-a8af-cef004101cef",
+  "name": "ЗАЛУУ МАЛЧНЫГ ДЭМЖИХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн АЛТАНГЭРЭЛ",
+  "url": "https://d.parliament.mn/tusul/a63e51cb-0ca5-41f0-a8af-cef004101cef",
+  "list": "drafting",
+  "publishDate": "2026-12-11T08:00:00.000Z",
+  "kind": "new",
+  "step": null
  }
 ]

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T00:00:10.869Z",
+ "checked_at": "2026-12-14T09:02:18.800Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
@@ -14,7 +14,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-12-10T08:00:00.000Z",
      "lawDate": "2026-12-10T08:00:00.000Z",
-     "updatedAt": "2026-12-11T19:48:04.339Z",
+     "updatedAt": "2026-12-13T17:52:54.761Z",
      "url": "https://d.parliament.mn/tusul/447a4b0d-742e-46aa-ba80-7332e06bfe60",
      "files": [
       {
@@ -131,7 +131,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-12-09T08:00:00.000Z",
      "lawDate": "2026-12-09T08:00:00.000Z",
-     "updatedAt": "2026-12-12T07:11:14.122Z",
+     "updatedAt": "2026-12-13T18:44:07.614Z",
      "url": "https://d.parliament.mn/tusul/f993e286-c38e-4d9a-b283-328a07a7f6bc",
      "files": [
       {
@@ -195,7 +195,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-12-04T08:00:00.000Z",
      "lawDate": "2026-12-04T08:00:00.000Z",
-     "updatedAt": "2026-12-10T20:44:14.693Z",
+     "updatedAt": "2026-12-13T19:38:25.745Z",
      "url": "https://d.parliament.mn/tusul/40d21c57-7424-4749-b6ed-2b32cfaedbd3",
      "files": [
       {
@@ -642,7 +642,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-27T05:00:00.000Z",
      "lawDate": "2026-11-27T05:00:00.000Z",
-     "updatedAt": "2026-12-13T01:46:49.703Z",
+     "updatedAt": "2026-12-13T21:03:57.930Z",
      "url": "https://d.parliament.mn/tusul/187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
      "files": [
       {
@@ -3327,7 +3327,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-07-01T07:40:24.045Z",
      "lawDate": "2026-07-06T08:00:00.000Z",
-     "updatedAt": "2026-11-30T00:06:06.854Z",
+     "updatedAt": "2026-12-14T00:25:56.782Z",
      "url": "https://d.parliament.mn/tusul/aa8c914c-52fd-4bf3-8e2f-a7cec1db52c4",
      "files": [
       {
@@ -13087,8 +13087,52 @@
   },
   "drafting": {
    "title": "Боловсруулж буй төслүүд",
-   "count": 191,
+   "count": 192,
    "items": [
+    {
+     "id": "a63e51cb-0ca5-41f0-a8af-cef004101cef",
+     "list": "drafting",
+     "name": "ЗАЛУУ МАЛЧНЫГ ДЭМЖИХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "УИХ-ын гишүүн АЛТАНГЭРЭЛ",
+     "step": null,
+     "publishDate": "2026-12-11T08:00:00.000Z",
+     "lawDate": "2026-12-11T08:00:00.000Z",
+     "updatedAt": "2026-12-13T21:13:59.221Z",
+     "url": "https://d.parliament.mn/tusul/a63e51cb-0ca5-41f0-a8af-cef004101cef",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "Zaluu_malchin_uzel_barimtlal_1.docx",
+       "url": "https://lawforum.parliament.mn/files/28974/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "Zaluu_malchin_tovch_taniltsuulga_1.docx",
+       "url": "https://lawforum.parliament.mn/files/28975/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "Zaluu_malchin_delgerengui_taniltsuulga_1.docx",
+       "url": "https://lawforum.parliament.mn/files/28976/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "Zaluu_malchin_dagaldah_huuliin_tosluud_1.docx",
+       "url": "https://lawforum.parliament.mn/files/28977/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "Zaluu_malchin_ur_nuluunii_unelgee 01.docx",
+       "url": "https://lawforum.parliament.mn/files/28978/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "Zaluu_malchin_zardlyn_tootsoo 01.docx",
+       "url": "https://lawforum.parliament.mn/files/28979/?d=1"
+      }
+     ]
+    },
     {
      "id": "3132bd3b-bc68-4123-9018-effa9a9ea6e8",
      "list": "drafting",
@@ -13254,7 +13298,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-12-01T03:00:00.000Z",
      "lawDate": "2026-12-01T03:00:00.000Z",
-     "updatedAt": "2026-12-11T19:53:29.671Z",
+     "updatedAt": "2026-12-13T19:41:57.377Z",
      "url": "https://d.parliament.mn/tusul/d8982b57-06be-437c-b7b6-ba48af3a148a",
      "files": [
       {
@@ -17235,7 +17279,7 @@
      "step": null,
      "publishDate": "2026-02-25T08:00:00.000Z",
      "lawDate": "2026-02-25T08:00:00.000Z",
-     "updatedAt": "2026-12-10T06:09:16.252Z",
+     "updatedAt": "2026-12-13T20:50:58.915Z",
      "url": "https://d.parliament.mn/tusul/1b66bb01-5e66-4c57-8c40-e25c65e0e65e",
      "files": [
       {
