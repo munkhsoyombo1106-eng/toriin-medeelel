@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T03:51:12.558Z",
+ "checked_at": "2026-12-16T09:15:18.954Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
@@ -195,7 +195,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-12-04T08:00:00.000Z",
      "lawDate": "2026-12-04T08:00:00.000Z",
-     "updatedAt": "2026-12-13T19:38:25.745Z",
+     "updatedAt": "2026-12-16T00:40:49.059Z",
      "url": "https://d.parliament.mn/tusul/40d21c57-7424-4749-b6ed-2b32cfaedbd3",
      "files": [
       {
@@ -430,7 +430,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-30T08:00:00.000Z",
      "lawDate": "2026-11-30T08:00:00.000Z",
-     "updatedAt": "2026-12-15T06:33:57.580Z",
+     "updatedAt": "2026-12-15T21:12:40.280Z",
      "url": "https://d.parliament.mn/tusul/940f0eb2-09e9-4678-9452-e15456fbe9b3",
      "files": [
       {
@@ -642,7 +642,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-27T05:00:00.000Z",
      "lawDate": "2026-11-27T05:00:00.000Z",
-     "updatedAt": "2026-12-15T17:49:05.905Z",
+     "updatedAt": "2026-12-15T22:35:12.676Z",
      "url": "https://d.parliament.mn/tusul/187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
      "files": [
       {
@@ -686,7 +686,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-25T08:00:00.000Z",
      "lawDate": "2026-11-25T08:00:00.000Z",
-     "updatedAt": "2026-12-07T17:47:32.470Z",
+     "updatedAt": "2026-12-15T21:14:56.270Z",
      "url": "https://d.parliament.mn/tusul/8492d9f0-f82b-4868-a8d0-e276557b0024",
      "files": [
       {
@@ -1090,7 +1090,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-09T08:00:00.000Z",
      "lawDate": "2026-11-09T08:00:00.000Z",
-     "updatedAt": "2026-11-29T18:24:34.565Z",
+     "updatedAt": "2026-12-15T21:13:49.163Z",
      "url": "https://d.parliament.mn/tusul/c04e8cc5-38f3-4cc2-a648-a2bd0008b753",
      "files": [
       {
@@ -1763,7 +1763,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-09-30T08:00:00.000Z",
      "lawDate": "2026-09-30T08:00:00.000Z",
-     "updatedAt": "2026-12-02T20:18:11.429Z",
+     "updatedAt": "2026-12-15T21:14:34.149Z",
      "url": "https://d.parliament.mn/tusul/5e418d11-8dfc-4536-b66c-5c77e365a37b",
      "files": [
       {
@@ -1942,7 +1942,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-09-02T08:00:00.000Z",
      "lawDate": "2026-09-02T08:00:00.000Z",
-     "updatedAt": "2026-09-06T18:00:34.998Z",
+     "updatedAt": "2026-12-15T21:14:44.830Z",
      "url": "https://d.parliament.mn/tusul/c0384ff8-eb0d-44d4-9eac-c6d62a364c58",
      "files": [
       {
@@ -2823,7 +2823,7 @@
      "step": null,
      "publishDate": "2026-07-27T08:00:00.000Z",
      "lawDate": "2026-07-27T08:00:00.000Z",
-     "updatedAt": "2026-12-12T22:38:16.761Z",
+     "updatedAt": "2026-12-15T21:15:25.951Z",
      "url": "https://d.parliament.mn/tusul/bf657c37-a47e-4685-855b-b2b490945f00",
      "files": [
       {
@@ -4074,7 +4074,7 @@
      "step": "Ажлын хэсэг",
      "publishDate": "2026-06-12T08:00:00.000Z",
      "lawDate": "2026-06-12T08:00:00.000Z",
-     "updatedAt": "2026-11-24T01:26:58.852Z",
+     "updatedAt": "2026-12-15T21:16:51.894Z",
      "url": "https://d.parliament.mn/tusul/ac49b9d6-a9eb-49cf-9be9-6af1f0865e5f",
      "files": [
       {
@@ -13087,8 +13087,52 @@
   },
   "drafting": {
    "title": "Боловсруулж буй төслүүд",
-   "count": 193,
+   "count": 194,
    "items": [
+    {
+     "id": "c65093c8-3d85-4d69-b04f-daa4296e3ad2",
+     "list": "drafting",
+     "name": "БАНКНЫ ТУХАЙ ХУУЛЬД ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "УИХ-ын гишүүн СОРОНЗОНБОЛД",
+     "step": "Боловсруулж буй",
+     "publishDate": "2026-12-15T08:00:00.000Z",
+     "lawDate": "2026-12-16T08:00:00.000Z",
+     "updatedAt": "2026-12-15T21:15:09.092Z",
+     "url": "https://d.parliament.mn/tusul/c65093c8-3d85-4d69-b04f-daa4296e3ad2",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "02_Үзэл баримтлал_Банкны тухай_17.4_сайжруулсан.docx",
+       "url": "https://lawforum.parliament.mn/files/28986/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "02_Хэрэгжилтийн_үнэлгээ_40_хувь_эцсийн_2.docx",
+       "url": "https://lawforum.parliament.mn/files/28988/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "Үр_нөлөөний_үнэлгээ_final_1.docx",
+       "url": "https://lawforum.parliament.mn/files/28991/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "04_Зардлын тооцоо хийсэн тайлан_Банкны тухай_17.4.docx",
+       "url": "https://lawforum.parliament.mn/files/28989/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "06_Хуулийн төслийн дэлгэрэнгүй танилцуулга_Банкны тухай_17.4_v3.docx",
+       "url": "https://lawforum.parliament.mn/files/28990/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "Тандан судалгаа_40_final_1.docx",
+       "url": "https://lawforum.parliament.mn/files/28992/?d=1"
+      }
+     ]
+    },
     {
      "id": "4843b29c-3509-46de-9ded-7ae6d7ad19cb",
      "list": "drafting",
@@ -13098,7 +13142,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-12-14T08:00:00.000Z",
      "lawDate": "2026-12-15T08:00:00.000Z",
-     "updatedAt": "2026-12-15T08:14:55.143Z",
+     "updatedAt": "2026-12-15T21:22:30.186Z",
      "url": "https://d.parliament.mn/tusul/4843b29c-3509-46de-9ded-7ae6d7ad19cb",
      "files": [
       {

@@ -634,5 +634,16 @@
   "publishDate": "2026-12-14T08:00:00.000Z",
   "kind": "new",
   "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-16T09:15:18.954Z",
+  "id": "c65093c8-3d85-4d69-b04f-daa4296e3ad2",
+  "name": "БАНКНЫ ТУХАЙ ХУУЛЬД ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн СОРОНЗОНБОЛД",
+  "url": "https://d.parliament.mn/tusul/c65093c8-3d85-4d69-b04f-daa4296e3ad2",
+  "list": "drafting",
+  "publishDate": "2026-12-15T08:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
  }
 ]
