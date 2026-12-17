@@ -645,5 +645,27 @@
   "publishDate": "2026-12-15T08:00:00.000Z",
   "kind": "new",
   "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-17T15:16:27.135Z",
+  "id": "ffd95228-4b71-4e4e-956a-ca69442bfb05",
+  "name": "Элчин сайд нарыг эгүүлэн татах, томилох асуудлаар зөвшилцөх тухай",
+  "initiator": "Монгол Улсын Ерөнхийлөгч",
+  "url": "https://d.parliament.mn/tusul/ffd95228-4b71-4e4e-956a-ca69442bfb05",
+  "list": "submitted",
+  "publishDate": "2026-12-16T08:00:00.000Z",
+  "kind": "new",
+  "step": null
+ },
+ {
+  "detected_at": "2026-12-17T15:16:27.135Z",
+  "id": "6aaee09d-9de6-422c-a2f3-095674cd9c4e",
+  "name": "ЦАХИМ ЗАЛИЛАНГААС СЭРГИЙЛЭХ, ХОХИРОГЧИЙН  ЭРХИЙГ ХАМГААЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БЯМБАЦОГТ",
+  "url": "https://d.parliament.mn/tusul/6aaee09d-9de6-422c-a2f3-095674cd9c4e",
+  "list": "submitted",
+  "publishDate": "2026-12-08T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
  }
 ]
