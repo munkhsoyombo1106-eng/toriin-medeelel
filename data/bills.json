@@ -1,10 +1,29 @@
 {
- "checked_at": "2026-12-17T23:42:52.234Z",
+ "checked_at": "2026-12-18T15:12:45.111Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
-   "count": 264,
+   "count": 265,
    "items": [
+    {
+     "id": "567e57f8-d5af-4e8a-b524-de126330a323",
+     "list": "submitted",
+     "name": "Аудитын сэдэв: ЦӨЛЖИЛТТЭЙ ТЭМЦЭХ ТУХАЙ “НЭГДСЭН ҮНДЭСТНИЙ БАЙГУУЛЛАГЫН СУУРЬ КОНВЕНЦЫН ОРОЛЦОГЧ ТАЛУУДЫН 17 ДУГААР БАГА ХУРАЛ (СОР17)-ЫН САНХҮҮЖИЛТИЙН ЗАРЦУУЛАЛТ, ҮР ДҮН”",
+     "type": "Тайлан мэдээлэл",
+     "initiator": "УИХ-ын гишүүн Ууганцэцэг",
+     "step": null,
+     "publishDate": "2026-12-18T09:14:16.782Z",
+     "lawDate": "2026-12-18T09:14:18.079Z",
+     "updatedAt": "2026-12-18T01:14:18.092Z",
+     "url": "https://d.parliament.mn/tusul/567e57f8-d5af-4e8a-b524-de126330a323",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
+       "name": "COP17-тайлан.pdf",
+       "url": "https://lawforum.parliament.mn/files/29036/?d=1"
+      }
+     ]
+    },
     {
      "id": "ffd95228-4b71-4e4e-956a-ca69442bfb05",
      "list": "submitted",
@@ -13,8 +32,8 @@
      "initiator": "Монгол Улсын Ерөнхийлөгч",
      "step": null,
      "publishDate": "2026-12-16T08:00:00.000Z",
-     "lawDate": "2026-12-17T09:56:55.037Z",
-     "updatedAt": "2026-12-17T01:59:10.277Z",
+     "lawDate": "2026-12-16T08:00:00.000Z",
+     "updatedAt": "2026-12-17T22:05:30.290Z",
      "url": "https://d.parliament.mn/tusul/ffd95228-4b71-4e4e-956a-ca69442bfb05",
      "files": [
       {
@@ -28,89 +47,9 @@
        "url": "https://lawforum.parliament.mn/files/29013/?d=1"
       },
       {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-9-10.pdf",
-       "url": "https://lawforum.parliament.mn/files/29016/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-12-13.pdf",
-       "url": "https://lawforum.parliament.mn/files/29018/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-15-16.pdf",
-       "url": "https://lawforum.parliament.mn/files/29020/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-18-19.pdf",
-       "url": "https://lawforum.parliament.mn/files/29022/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-21-22.pdf",
-       "url": "https://lawforum.parliament.mn/files/29024/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-24-25.pdf",
-       "url": "https://lawforum.parliament.mn/files/29026/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-27-28.pdf",
-       "url": "https://lawforum.parliament.mn/files/29028/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Бусад",
-       "name": "SKM_450i24122800410-30-31.pdf",
-       "url": "https://lawforum.parliament.mn/files/29030/?d=1"
-      },
-      {
        "category": "Өргөн мэдүүлэх -Танилцуулга",
        "name": "SKM_450i24122800410-6-7.pdf",
        "url": "https://lawforum.parliament.mn/files/29014/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-8.pdf",
-       "url": "https://lawforum.parliament.mn/files/29015/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-11.pdf",
-       "url": "https://lawforum.parliament.mn/files/29017/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-14.pdf",
-       "url": "https://lawforum.parliament.mn/files/29019/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-17.pdf",
-       "url": "https://lawforum.parliament.mn/files/29021/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-20.pdf",
-       "url": "https://lawforum.parliament.mn/files/29023/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-23.pdf",
-       "url": "https://lawforum.parliament.mn/files/29025/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-26.pdf",
-       "url": "https://lawforum.parliament.mn/files/29027/?d=1"
-      },
-      {
-       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
-       "name": "SKM_450i24122800410-29.pdf",
-       "url": "https://lawforum.parliament.mn/files/29029/?d=1"
       }
      ]
     },
@@ -169,10 +108,10 @@
      "name": "УЛСЫН ИХ ХУРЛЫН ЧУУЛГАНЫ ХУРАЛДААНЫ ДЭГИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ ОРУУЛАХ ТУХАЙ",
      "type": "Монгол Улсын хууль",
      "initiator": "УИХ-ын гишүүн ТЭМҮҮЖИН",
-     "step": "Өргөн баригдсан",
+     "step": "Хэлэлцэх эсэх",
      "publishDate": "2026-12-10T08:00:00.000Z",
      "lawDate": "2026-12-10T08:00:00.000Z",
-     "updatedAt": "2026-12-16T05:40:35.711Z",
+     "updatedAt": "2026-12-18T00:40:06.024Z",
      "url": "https://d.parliament.mn/tusul/7443f2a7-8dd1-4173-bdfa-0927560f8809",
      "files": [
       {
@@ -380,10 +319,10 @@
      "name": "МОНГОЛ УЛСЫН ЕРӨНХИЙЛӨГЧИЙН ТУХАЙ /ШИНЭЧИЛСЭН НАЙРУУЛГА/",
      "type": "Монгол Улсын хууль",
      "initiator": "УИХ-ын гишүүн ТЭМҮҮЖИН",
-     "step": "Өргөн баригдсан",
+     "step": "Хэлэлцэх эсэх",
      "publishDate": "2026-12-04T08:00:00.000Z",
      "lawDate": "2026-12-04T08:00:00.000Z",
-     "updatedAt": "2026-12-16T05:43:46.597Z",
+     "updatedAt": "2026-12-17T17:24:17.059Z",
      "url": "https://d.parliament.mn/tusul/40d21c57-7424-4749-b6ed-2b32cfaedbd3",
      "files": [
       {
@@ -618,7 +557,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-30T08:00:00.000Z",
      "lawDate": "2026-11-30T08:00:00.000Z",
-     "updatedAt": "2026-12-15T21:12:40.280Z",
+     "updatedAt": "2026-12-17T23:52:54.463Z",
      "url": "https://d.parliament.mn/tusul/940f0eb2-09e9-4678-9452-e15456fbe9b3",
      "files": [
       {
@@ -1696,7 +1635,7 @@
      "step": "Эцсийн хэлэлцүүлэг",
      "publishDate": "2026-10-13T08:00:00.000Z",
      "lawDate": "2026-10-13T08:00:00.000Z",
-     "updatedAt": "2026-12-10T22:14:46.516Z",
+     "updatedAt": "2026-12-17T17:23:21.257Z",
      "url": "https://d.parliament.mn/tusul/a8e4dd38-7be9-48c9-8fe3-338a2c7e0489",
      "files": [
       {
@@ -13280,8 +13219,101 @@
   },
   "drafting": {
    "title": "Боловсруулж буй төслүүд",
-   "count": 194,
+   "count": 196,
    "items": [
+    {
+     "id": "16af7766-4b59-4a23-bc96-9c85c4e9d3d6",
+     "list": "drafting",
+     "name": "МОНГОЛ УЛСЫН ШҮҮХИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ,  ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "УИХ-ын гишүүн МӨНХБААТАР",
+     "step": "Боловсруулж буй",
+     "publishDate": "2026-12-17T08:00:00.000Z",
+     "lawDate": "2026-12-18T08:00:00.000Z",
+     "updatedAt": "2026-12-18T01:15:17.959Z",
+     "url": "https://d.parliament.mn/tusul/16af7766-4b59-4a23-bc96-9c85c4e9d3d6",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "Үзэл баримтлал_5.docx",
+       "url": "https://lawforum.parliament.mn/files/29037/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "Үзэл баримтлал_5.docx",
+       "url": "https://lawforum.parliament.mn/files/29039/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "2.Танилцуулга.docx",
+       "url": "https://lawforum.parliament.mn/files/29038/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "4.2.Санхүү тооцоо №01.docx",
+       "url": "https://lawforum.parliament.mn/files/29040/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "4_3_Шүүхийн_дата_төвийн_төсвийн_тооцоо_№02.xlsx",
+       "url": "https://lawforum.parliament.mn/files/29041/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "4.1.Зардал нэгдсэн дүн.docx",
+       "url": "https://lawforum.parliament.mn/files/29042/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "5_Хэрэгцээ_шаардлагыг_тандан_судалсан_тайлан.docx",
+       "url": "https://lawforum.parliament.mn/files/29044/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "6_Хэрэгжилтийн_үр_дагаварт_үнэлгээ.docx",
+       "url": "https://lawforum.parliament.mn/files/29045/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "7.Үр нөлөөний үнэлгээ.docx",
+       "url": "https://lawforum.parliament.mn/files/29046/?d=1"
+      }
+     ]
+    },
+    {
+     "id": "b7c7ea33-bbda-4c6f-ad7c-80c6c0888ff5",
+     "list": "drafting",
+     "name": "ТӨРИЙН АЛБАНЫ ТУХАЙ ХУУЛЬД НЭМЭЛТ,  ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "УИХ-ын гишүүн ГАНХУЯГ",
+     "step": "Боловсруулж буй",
+     "publishDate": "2026-12-17T08:00:00.000Z",
+     "lawDate": "2026-12-18T08:00:00.000Z",
+     "updatedAt": "2026-12-17T23:02:48.467Z",
+     "url": "https://d.parliament.mn/tusul/b7c7ea33-bbda-4c6f-ad7c-80c6c0888ff5",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "ҮБ ТАтХ нэмэлт, өөрчлөлт 12.17.docx",
+       "url": "https://lawforum.parliament.mn/files/29031/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "дэлгэрэнгүй танилцуулга ТАтХ.docx",
+       "url": "https://lawforum.parliament.mn/files/29032/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "товч танилцуулга ТАтХ.docx",
+       "url": "https://lawforum.parliament.mn/files/29033/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "Тандан судалгаа-ТАтХ.docx",
+       "url": "https://lawforum.parliament.mn/files/29034/?d=1"
+      }
+     ]
+    },
     {
      "id": "c65093c8-3d85-4d69-b04f-daa4296e3ad2",
      "list": "drafting",
@@ -13291,7 +13323,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-12-15T08:00:00.000Z",
      "lawDate": "2026-12-16T08:00:00.000Z",
-     "updatedAt": "2026-12-16T04:35:43.610Z",
+     "updatedAt": "2026-12-17T20:57:08.859Z",
      "url": "https://d.parliament.mn/tusul/c65093c8-3d85-4d69-b04f-daa4296e3ad2",
      "files": [
       {
@@ -17892,7 +17924,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-02-22T02:00:00.000Z",
      "lawDate": "2026-02-23T08:00:00.000Z",
-     "updatedAt": "2026-12-09T05:28:07.415Z",
+     "updatedAt": "2026-12-17T23:40:09.140Z",
      "url": "https://d.parliament.mn/tusul/39eb5e9b-76a3-4de0-9039-321858d06a6a",
      "files": [
       {
