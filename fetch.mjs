@@ -35,7 +35,15 @@ const latest = issues[0];
 // Өмнө нь уншсан бол дахин татахгүй
 if (existsSync('data/latest.json')) {
   const prev = JSON.parse(readFileSync('data/latest.json', 'utf8'));
-  if (prev.url === latest.url && prev.toc) { await browser.close(); process.exit(0); }
+  if (prev.url === latest.url && prev.toc) {
+    // Шинэ дугаар гараагүй ч шалгасан цагийг шинэчилнэ (тойм "хуучирсан" гэж андуурахгүй)
+    writeFileSync('data/latest.json', JSON.stringify({
+      ...prev, checked_at: new Date().toISOString(), recent_issues: issues.slice(0, 5)
+    }, null, 2));
+    await browser.close();
+    console.log(`OK: шинэ дугаар алга, хамгийн сүүлийн №${prev.no}`);
+    process.exit(0);
+  }
 }
 
 // 2. Дугаарын хуудаснаас PDF холбоос олох
