@@ -9,15 +9,22 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 20
-      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: poppler-utils суулгах (3 удаа оролдоно)
+        run: |
+          for i in 1 2 3; do sudo apt-get update && sudo apt-get install -y poppler-utils && exit 0; sleep 20; done
+          exit 1
       - run: npm install playwright@1.47.2 && npx playwright install --with-deps chromium
       - run: node fetch.mjs
       - name: Commit
@@ -25,5 +32,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add data
-          git diff --cached --quiet || git commit -m "Төрийн мэдээлэл: шинэчлэл $(date -u +%F)"
-          git push
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Төрийн мэдээлэл: шинэчлэл $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
