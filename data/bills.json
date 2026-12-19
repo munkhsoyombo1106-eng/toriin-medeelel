@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-18T23:46:54.710Z",
+ "checked_at": "2026-12-19T14:27:21.989Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
-   "count": 265,
+   "count": 266,
    "items": [
     {
      "id": "567e57f8-d5af-4e8a-b524-de126330a323",
@@ -1709,7 +1709,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-10-07T08:00:00.000Z",
      "lawDate": "2026-10-07T08:00:00.000Z",
-     "updatedAt": "2026-12-06T18:14:04.923Z",
+     "updatedAt": "2026-12-19T03:35:23.661Z",
      "url": "https://d.parliament.mn/tusul/6b5e1d03-a49a-4339-9a68-12543ba61878",
      "files": [
       {
@@ -11636,6 +11636,65 @@
      ]
     },
     {
+     "id": "f832f55f-6f07-4576-9593-46f2119da631",
+     "list": "submitted",
+     "name": "АЖИЛЛАХ ХҮЧНИЙ ШИЛЖИЛТ ХӨДӨЛГӨӨНИЙ  ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+     "type": "Монгол Улсын хууль",
+     "initiator": "Монгол Улсын Засгийн газар",
+     "step": "Өргөн баригдсан",
+     "publishDate": "2024-12-19T02:43:08.510Z",
+     "lawDate": "2024-12-19T08:00:00.000Z",
+     "updatedAt": "2026-12-18T18:44:58.963Z",
+     "url": "https://d.parliament.mn/tusul/f832f55f-6f07-4576-9593-46f2119da631",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "Uzel barimtlal 11.01.pdf",
+       "url": "https://lawforum.parliament.mn/files/4463/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "Дэлгэрэнгүй танилцуулга 11.15.docx",
+       "url": "https://lawforum.parliament.mn/files/4464/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "Дэлгэрэнгүй танилцуулга 11.15 (1).docx",
+       "url": "https://lawforum.parliament.mn/files/4465/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "Тандан судалгаа.pdf",
+       "url": "https://lawforum.parliament.mn/files/4466/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "Үр нөлөөний судалгаа.pdf",
+       "url": "https://lawforum.parliament.mn/files/4467/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "Зардлын тооцоолол.pdf",
+       "url": "https://lawforum.parliament.mn/files/4468/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль санаачлагчийн албан бичиг",
+       "name": "Албан бичиг.pdf",
+       "url": "https://lawforum.parliament.mn/files/4469/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Өргөн мэдүүлсэн төслийн цахим эх хувь",
+       "name": "цахим эх хувь.pdf",
+       "url": "https://lawforum.parliament.mn/files/4470/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
+       "name": "АХШХтХ_нэмэлт,_өөрчлөлт_төсөл_11.15 final 2.docx",
+       "url": "https://lawforum.parliament.mn/files/17351/?d=1"
+      }
+     ]
+    },
+    {
      "id": "31d89f54-c686-4780-b2b9-a964ad8d7217",
      "list": "submitted",
      "name": "МОНГОЛ УЛСАД ХӨДӨЛМӨР ЭРХЛЭХ ГАДААД АЖИЛТНЫ ТОО, ХУВЬ ХЭМЖЭЭ ТОГТООХГҮЙ БАЙХ, ГАДААД АЖИЛТНЫ АЖЛЫН БАЙРНЫ ТӨЛБӨРӨӨС ЧӨЛӨӨЛӨХ ТУХАЙ",
@@ -13230,7 +13289,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-12-17T08:00:00.000Z",
      "lawDate": "2026-12-18T08:00:00.000Z",
-     "updatedAt": "2026-12-18T01:15:17.959Z",
+     "updatedAt": "2026-12-19T03:26:03.432Z",
      "url": "https://d.parliament.mn/tusul/16af7766-4b59-4a23-bc96-9c85c4e9d3d6",
      "files": [
       {
@@ -15078,7 +15137,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-09-11T08:00:00.000Z",
      "lawDate": "2026-09-11T08:00:00.000Z",
-     "updatedAt": "2026-11-22T10:51:12.269Z",
+     "updatedAt": "2026-12-18T19:18:33.496Z",
      "url": "https://d.parliament.mn/tusul/0b6e4d18-c9c6-4d0e-b3a3-70774a6f6c0b",
      "files": [
       {
