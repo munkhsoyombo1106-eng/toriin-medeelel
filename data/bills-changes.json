@@ -735,5 +735,63 @@
   "publishDate": "2024-12-19T02:43:08.510Z",
   "kind": "new",
   "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-21T18:05:01.454Z",
+  "id": "deaebfc9-6e90-43dc-b1b2-1592aca8c1a5",
+  "name": "НИЙТЭЭР ТЭМДЭГЛЭХ БАЯРЫН БОЛОН ТЭМДЭГЛЭЛТ ӨДРҮҮДИЙН ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БУМ-ОЧИР",
+  "url": "https://d.parliament.mn/tusul/deaebfc9-6e90-43dc-b1b2-1592aca8c1a5",
+  "list": "submitted",
+  "publishDate": "2026-12-18T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-21T18:05:01.454Z",
+  "id": "357814e5-331d-4348-8802-2fbcde4fc6fb",
+  "name": "МОНГОЛ УЛСЫН ЭРДЭНЭСИЙН САНГИЙН  ОРЛОГО, ЗАРЛАГЫН 2026 ОНЫ ГҮЙЦЭТГЭЛ, 2027 ОНЫ ТӨСВИЙН ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ЗАЯАБАЛ",
+  "url": "https://d.parliament.mn/tusul/357814e5-331d-4348-8802-2fbcde4fc6fb",
+  "list": "submitted",
+  "publishDate": "2026-12-17T01:04:33.798Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-21T18:05:01.454Z",
+  "id": "24ba95f2-2bce-483a-8fb7-cac2dc430c54",
+  "name": "ШИНЖЛЭХ УХААН, ТЕХНОЛОГИЙН ТУХАЙ ХУУЛЬД  НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн РЭГДЭЛ",
+  "url": "https://d.parliament.mn/tusul/24ba95f2-2bce-483a-8fb7-cac2dc430c54",
+  "list": "submitted",
+  "publishDate": "2026-12-02T08:00:00.000Z",
+  "kind": "step",
+  "from_step": null,
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-21T18:05:01.454Z",
+  "id": "63eaacbe-028a-4149-90fd-777ccc637de2",
+  "name": "ТӨРИЙН ХУДАЛДАН АВАХ АЖИЛЛАГААНЫ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн САЙНЗОРИГ",
+  "url": "https://d.parliament.mn/tusul/63eaacbe-028a-4149-90fd-777ccc637de2",
+  "list": "submitted",
+  "publishDate": "2026-07-02T01:07:55.283Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Анхны хэлэлцүүлэг"
+ },
+ {
+  "detected_at": "2026-12-21T18:05:01.454Z",
+  "id": "ed2cd24a-3d75-45b5-87c8-23ef93ce2a9c",
+  "name": "СУРГУУЛИЙН ӨМНӨХ БОЛОН ЕРӨНХИЙ БОЛОВСРОЛЫН  ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ  ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн СЭДДОРЖ",
+  "url": "https://d.parliament.mn/tusul/ed2cd24a-3d75-45b5-87c8-23ef93ce2a9c",
+  "list": "submitted",
+  "publishDate": "2026-06-10T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Ажлын хэсэг"
  }
 ]
