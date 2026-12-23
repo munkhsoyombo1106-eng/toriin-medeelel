@@ -815,5 +815,51 @@
   "publishDate": "2026-12-08T08:00:00.000Z",
   "kind": "new",
   "step": null
+ },
+ {
+  "detected_at": "2026-12-23T15:55:32.620Z",
+  "id": "88a8f4e8-dbd7-4ad9-87f1-01c869dc90a6",
+  "name": "Аудитын сэдэв: ТӨСВИЙН ХӨРӨНГӨӨР БАРИГДАЖ БАЙГАА БАРИЛГА БАЙГУУЛАМЖИЙН ЗУРАГ ТӨСЛИЙН ТӨЛӨВЛӨЛТ, ГҮЙЦЭТГЭЛИЙН ҮР ДҮН",
+  "initiator": "Үндэсний аудитын газар",
+  "url": "https://d.parliament.mn/tusul/88a8f4e8-dbd7-4ad9-87f1-01c869dc90a6",
+  "list": "submitted",
+  "publishDate": "2026-12-14T08:00:00.000Z",
+  "kind": "new",
+  "step": null
+ },
+ {
+  "detected_at": "2026-12-23T15:55:32.620Z",
+  "id": "de6be276-02f3-45ba-b51b-05806b3f1ff3",
+  "name": "НИЙГМИЙН СҮЛЖЭЭНД ХҮҮХДИЙН ОРОЛЦООГ ЗОХИЦУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн НАРАНБАЯР",
+  "url": "https://d.parliament.mn/tusul/de6be276-02f3-45ba-b51b-05806b3f1ff3",
+  "list": "submitted",
+  "publishDate": "2026-07-23T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Анхны хэлэлцүүлэг"
+ },
+ {
+  "detected_at": "2026-12-23T15:55:32.620Z",
+  "id": "f4160ba4-331d-4465-9bc1-6e85c5770e0d",
+  "name": "ЭРҮҮЛ МЭНДИЙН АЖИЛТНЫ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн МӨНХСАЙХАН",
+  "url": "https://d.parliament.mn/tusul/f4160ba4-331d-4465-9bc1-6e85c5770e0d",
+  "list": "submitted",
+  "publishDate": "2026-07-01T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Хэлэлцэх эсэх"
+ },
+ {
+  "detected_at": "2026-12-23T15:55:32.620Z",
+  "id": "78798bc3-b410-4adf-9f21-63b719861da3",
+  "name": "ХУВЬ ХҮНИЙ ОРЛОГЫН АЛБАН ТАТВАРЫН ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ  ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн МӨНХСОЁЛ",
+  "url": "https://d.parliament.mn/tusul/78798bc3-b410-4adf-9f21-63b719861da3",
+  "list": "drafting",
+  "publishDate": "2026-12-22T08:00:00.000Z",
+  "kind": "new",
+  "step": "Боловсруулж буй"
  }
 ]
