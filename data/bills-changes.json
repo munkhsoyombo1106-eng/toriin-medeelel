@@ -861,5 +861,29 @@
   "publishDate": "2026-12-22T08:00:00.000Z",
   "kind": "new",
   "step": "Боловсруулж буй"
+ },
+ {
+  "detected_at": "2026-12-24T15:49:53.746Z",
+  "id": "7818e6c8-7ed7-492c-a388-6ca29b336b95",
+  "name": "СААДГҮЙ ОРЧИН, ХҮРТЭЭМЖТЭЙ ҮЙЛЧИЛГЭЭНИЙ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн САРАНЧУЛУУН",
+  "url": "https://d.parliament.mn/tusul/7818e6c8-7ed7-492c-a388-6ca29b336b95",
+  "list": "submitted",
+  "publishDate": "2026-11-11T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Хэлэлцэх эсэх"
+ },
+ {
+  "detected_at": "2026-12-24T15:49:53.746Z",
+  "id": "de6be276-02f3-45ba-b51b-05806b3f1ff3",
+  "name": "НИЙГМИЙН СҮЛЖЭЭНД ХҮҮХДИЙН ОРОЛЦООГ ЗОХИЦУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн НАРАНБАЯР",
+  "url": "https://d.parliament.mn/tusul/de6be276-02f3-45ba-b51b-05806b3f1ff3",
+  "list": "submitted",
+  "publishDate": "2026-07-23T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Анхны хэлэлцүүлэг",
+  "step": "Эцсийн хэлэлцүүлэг"
  }
 ]
