@@ -885,5 +885,29 @@
   "kind": "step",
   "from_step": "Анхны хэлэлцүүлэг",
   "step": "Эцсийн хэлэлцүүлэг"
+ },
+ {
+  "detected_at": "2026-12-25T15:54:00.054Z",
+  "id": "be19782d-333d-4136-9438-7689cc90b810",
+  "name": "Асрах үйлчилгээний тухай",
+  "initiator": "УИХ-ын гишүүн ЭНХТУЯА",
+  "url": "https://d.parliament.mn/tusul/be19782d-333d-4136-9438-7689cc90b810",
+  "list": "submitted",
+  "publishDate": "2026-06-23T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Өргөн баригдсан",
+  "step": "Ажлын хэсэг"
+ },
+ {
+  "detected_at": "2026-12-25T15:54:00.054Z",
+  "id": "3f4a9ddc-3844-40e5-a835-73a124b4b3ec",
+  "name": "ХҮҮХДИЙН ХӨГЖЛИЙГ ДЭМЖИХ ТУХАЙ  /Анхдагч хууль/",
+  "initiator": "УИХ-ын гишүүн БАДАМСҮРЭН",
+  "url": "https://d.parliament.mn/tusul/3f4a9ddc-3844-40e5-a835-73a124b4b3ec",
+  "list": "submitted",
+  "publishDate": "2026-05-04T08:00:00.000Z",
+  "kind": "step",
+  "from_step": null,
+  "step": "Ажлын хэсэг"
  }
 ]
