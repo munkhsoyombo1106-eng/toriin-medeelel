@@ -1,10 +1,59 @@
 {
- "checked_at": "2026-12-28T00:05:21.451Z",
+ "checked_at": "2026-12-28T19:18:56.252Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
-   "count": 271,
+   "count": 272,
    "items": [
+    {
+     "id": "24a6f4dd-dc19-4935-9f02-961aff349ed4",
+     "list": "submitted",
+     "name": "ТОГТООЛ ХҮЧИНГҮЙ БОЛСОНД ТООЦОХ ТУХАЙ",
+     "type": "Улсын Их Хурлын тогтоол",
+     "initiator": "УИХ-ын гишүүн БАДАМСҮРЭН",
+     "step": "Өргөн баригдсан",
+     "publishDate": "2026-12-25T08:00:00.000Z",
+     "lawDate": "2026-12-25T08:00:00.000Z",
+     "updatedAt": "2026-12-28T01:18:55.337Z",
+     "url": "https://d.parliament.mn/tusul/24a6f4dd-dc19-4935-9f02-961aff349ed4",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": " үзэл баримтлал .docx",
+       "url": "https://lawforum.parliament.mn/files/29126/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "Танилцуулга дэлгэрэнгүй.docx",
+       "url": "https://lawforum.parliament.mn/files/29127/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "танилцуулга товч.docx",
+       "url": "https://lawforum.parliament.mn/files/29128/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Тухайн харилцааг зохицуулж байгаа хууль тогтоомжийн хэрэгжилтийн үр дагаврын үнэлгээ",
+       "name": "5.Хууль тогтоомжийн хэрэгжилтийн үр дагаварт үнэлгээний тайлан.docx",
+       "url": "https://lawforum.parliament.mn/files/29129/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "6.Зардлын тооцоо.docx",
+       "url": "https://lawforum.parliament.mn/files/29130/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "7.Үр нөлөөний үнэлгээний тайлан.docx",
+       "url": "https://lawforum.parliament.mn/files/29131/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Өргөн мэдүүлсэн төслийн цахим эх хувь",
+       "name": "Тогтоолын төсөл.docx",
+       "url": "https://lawforum.parliament.mn/files/29132/?d=1"
+      }
+     ]
+    },
     {
      "id": "567e57f8-d5af-4e8a-b524-de126330a323",
      "list": "submitted",
@@ -914,7 +963,7 @@
      "step": "Өргөн баригдсан",
      "publishDate": "2026-11-27T05:00:00.000Z",
      "lawDate": "2026-11-27T05:00:00.000Z",
-     "updatedAt": "2026-12-22T05:09:07.315Z",
+     "updatedAt": "2026-12-27T18:48:40.199Z",
      "url": "https://d.parliament.mn/tusul/187de6bf-fbc1-4ddf-9fc0-f816dd58026d",
      "files": [
       {
@@ -4644,10 +4693,10 @@
      "name": "СУРГУУЛИЙН ӨМНӨХ БОЛОН ЕРӨНХИЙ БОЛОВСРОЛЫН  ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ  ОРУУЛАХ ТУХАЙ",
      "type": "Монгол Улсын хууль",
      "initiator": "УИХ-ын гишүүн СЭДДОРЖ",
-     "step": "Ажлын хэсэг",
+     "step": "Эцсийн хэлэлцүүлэг",
      "publishDate": "2026-06-10T08:00:00.000Z",
      "lawDate": "2026-06-10T08:00:00.000Z",
-     "updatedAt": "2026-12-20T19:49:43.693Z",
+     "updatedAt": "2026-12-27T23:12:31.951Z",
      "url": "https://d.parliament.mn/tusul/ed2cd24a-3d75-45b5-87c8-23ef93ce2a9c",
      "files": [
       {
@@ -15415,7 +15464,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2026-09-10T08:00:00.000Z",
      "lawDate": "2026-09-10T08:00:00.000Z",
-     "updatedAt": "2026-11-08T18:02:51.609Z",
+     "updatedAt": "2026-12-27T19:28:53.964Z",
      "url": "https://d.parliament.mn/tusul/74d7527a-7a9a-4437-ae74-c01a77882e38",
      "files": [
       {
@@ -18793,7 +18842,7 @@
      "step": "Боловсруулж буй",
      "publishDate": "2025-12-01T08:00:00.000Z",
      "lawDate": "2025-12-01T08:00:00.000Z",
-     "updatedAt": "2026-12-03T01:44:52.787Z",
+     "updatedAt": "2026-12-28T01:49:33.845Z",
      "url": "https://d.parliament.mn/tusul/48f8de6a-fc50-436b-b4e2-9569da4bb213",
      "files": [
       {

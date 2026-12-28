@@ -909,5 +909,28 @@
   "kind": "step",
   "from_step": null,
   "step": "Ажлын хэсэг"
+ },
+ {
+  "detected_at": "2026-12-28T19:18:56.252Z",
+  "id": "24a6f4dd-dc19-4935-9f02-961aff349ed4",
+  "name": "ТОГТООЛ ХҮЧИНГҮЙ БОЛСОНД ТООЦОХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн БАДАМСҮРЭН",
+  "url": "https://d.parliament.mn/tusul/24a6f4dd-dc19-4935-9f02-961aff349ed4",
+  "list": "submitted",
+  "publishDate": "2026-12-25T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-28T19:18:56.252Z",
+  "id": "ed2cd24a-3d75-45b5-87c8-23ef93ce2a9c",
+  "name": "СУРГУУЛИЙН ӨМНӨХ БОЛОН ЕРӨНХИЙ БОЛОВСРОЛЫН  ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ  ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн СЭДДОРЖ",
+  "url": "https://d.parliament.mn/tusul/ed2cd24a-3d75-45b5-87c8-23ef93ce2a9c",
+  "list": "submitted",
+  "publishDate": "2026-06-10T08:00:00.000Z",
+  "kind": "step",
+  "from_step": "Ажлын хэсэг",
+  "step": "Эцсийн хэлэлцүүлэг"
  }
 ]
