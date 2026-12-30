@@ -932,5 +932,50 @@
   "kind": "step",
   "from_step": "Ажлын хэсэг",
   "step": "Эцсийн хэлэлцүүлэг"
+ },
+ {
+  "detected_at": "2026-12-30T16:23:51.460Z",
+  "id": "b20a83af-f170-4963-8dcd-55c929d87bc5",
+  "name": "Монгол Улсын Засгийн газраас Агаар, орчны бохирдлыг бууруулах чиглэлээр 2022-2025 он хэрэгжүүлсэн арга хэмжээний хэрэгжилт, үр дүн",
+  "initiator": "Үндэсний аудитын газар",
+  "url": "https://d.parliament.mn/tusul/b20a83af-f170-4963-8dcd-55c929d87bc5",
+  "list": "submitted",
+  "publishDate": "2026-12-29T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-30T16:23:51.460Z",
+  "id": "7a777f2c-8bfd-4225-8c60-a03682da6eaf",
+  "name": "СОЛИЛЦОХ НООТ БИЧИГ БОЛОН ЗЭЭЛИЙН ГЭРЭЭ СОЁРХОН БАТЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/7a777f2c-8bfd-4225-8c60-a03682da6eaf",
+  "list": "submitted",
+  "publishDate": "2026-12-28T08:00:00.000Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-30T16:23:51.460Z",
+  "id": "ee2c305f-0f1b-4f5a-87bd-d8eadfda0f52",
+  "name": "ТҮГЭЭМЭЛ ТАРХАЦТАЙ АШИГТ МАЛТМАЛЫН  ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/ee2c305f-0f1b-4f5a-87bd-d8eadfda0f52",
+  "list": "submitted",
+  "publishDate": "2026-12-23T08:00:00.000Z",
+  "kind": "new",
+  "step": null
+ },
+ {
+  "detected_at": "2026-12-30T16:23:51.460Z",
+  "id": "b8203862-6b26-4ccf-89a9-d16a1887ca05",
+  "name": "ГАЗРЫН ТОСНЫ ТУХАЙ ХУУЛЬД ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн СОРОНЗОНБОЛД",
+  "url": "https://d.parliament.mn/tusul/b8203862-6b26-4ccf-89a9-d16a1887ca05",
+  "list": "submitted",
+  "publishDate": "2026-05-06T08:15:18.249Z",
+  "kind": "step",
+  "from_step": "Ажлын хэсэг",
+  "step": "Батлах"
  }
 ]
