@@ -977,5 +977,54 @@
   "kind": "step",
   "from_step": "Ажлын хэсэг",
   "step": "Батлах"
+ },
+ {
+  "detected_at": "2026-12-31T16:37:44.218Z",
+  "id": "e24b9fda-2d76-4703-b66f-d8eccdfde945",
+  "name": "БАРИЛГЫН ТУХАЙ ХУУЛЬ  /Шинэчилсэн найруулга/",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/e24b9fda-2d76-4703-b66f-d8eccdfde945",
+  "list": "submitted",
+  "publishDate": "2026-12-23T05:09:02.231Z",
+  "kind": "new",
+  "step": "Өргөн баригдсан"
+ },
+ {
+  "detected_at": "2026-12-31T16:37:44.218Z",
+  "id": "80dff703-2e1f-4d7a-9ed5-dda803460642",
+  "name": "УЛС ТӨРИЙН ХИЛС ХЭРЭГТ ХЭЛМЭГДЭГЧДИЙГ ЦАГААТГАХ, ТЭДЭНД НӨХӨХ ОЛГОВОР ОЛГОХ ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "УИХ-ын гишүүн ПҮРЭВДОРЖ",
+  "url": "https://d.parliament.mn/tusul/80dff703-2e1f-4d7a-9ed5-dda803460642",
+  "list": "submitted",
+  "publishDate": "2026-07-02T08:00:00.000Z",
+  "kind": "official",
+  "step": null,
+  "official": {
+   "status": "passed",
+   "issue": "№43",
+   "issue_date": null,
+   "issue_url": null,
+   "doc_date": "2026-10-23",
+   "ambiguous": true
+  }
+ },
+ {
+  "detected_at": "2026-12-31T16:37:44.218Z",
+  "id": "a8d32cbf-db26-4572-9c4a-695d7fe5fafe",
+  "name": "АШИГТ МАЛТМАЛЫН ТУХАЙ ХУУЛЬД НЭМЭЛТ, ӨӨРЧЛӨЛТ ОРУУЛАХ ТУХАЙ",
+  "initiator": "Монгол Улсын Засгийн газар",
+  "url": "https://d.parliament.mn/tusul/a8d32cbf-db26-4572-9c4a-695d7fe5fafe",
+  "list": "submitted",
+  "publishDate": "2026-05-26T02:56:51.319Z",
+  "kind": "official",
+  "step": "Эцсийн хэлэлцүүлэг",
+  "official": {
+   "status": "passed",
+   "issue": "№43",
+   "issue_date": null,
+   "issue_url": null,
+   "doc_date": "2026-10-16",
+   "ambiguous": true
+  }
  }
 ]

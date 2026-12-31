@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-31T01:10:43.070Z",
+ "checked_at": "2026-12-31T16:37:44.218Z",
  "lists": {
   "submitted": {
    "title": "Өргөн мэдүүлсэн төслүүд",
-   "count": 275,
+   "count": 276,
    "items": [
     {
      "id": "b20a83af-f170-4963-8dcd-55c929d87bc5",
@@ -125,8 +125,8 @@
      "initiator": "Монгол Улсын Засгийн газар",
      "step": null,
      "publishDate": "2026-12-23T08:00:00.000Z",
-     "lawDate": "2026-12-23T08:00:00.000Z",
-     "updatedAt": "2026-12-29T19:34:41.722Z",
+     "lawDate": "2026-12-24T08:00:00.000Z",
+     "updatedAt": "2026-12-30T21:51:33.028Z",
      "url": "https://d.parliament.mn/tusul/ee2c305f-0f1b-4f5a-87bd-d8eadfda0f52",
      "files": [
       {
@@ -168,6 +168,100 @@
        "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
        "name": "14.Зардлын тооцоо.docx",
        "url": "https://lawforum.parliament.mn/files/29143/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "16.Саналын товъёог.docx",
+       "url": "https://lawforum.parliament.mn/files/29153/?d=1"
+      }
+     ]
+    },
+    {
+     "id": "e24b9fda-2d76-4703-b66f-d8eccdfde945",
+     "list": "submitted",
+     "name": "БАРИЛГЫН ТУХАЙ ХУУЛЬ  /Шинэчилсэн найруулга/",
+     "type": "Монгол Улсын хууль",
+     "initiator": "Монгол Улсын Засгийн газар",
+     "step": "Өргөн баригдсан",
+     "publishDate": "2026-12-23T05:09:02.231Z",
+     "lawDate": "2026-12-25T08:00:00.000Z",
+     "updatedAt": "2026-12-30T22:29:52.052Z",
+     "url": "https://d.parliament.mn/tusul/e24b9fda-2d76-4703-b66f-d8eccdfde945",
+     "files": [
+      {
+       "category": "Өргөн мэдүүлэх -Төслийн документ файл /DOC, DOCX/",
+       "name": "1.Барилгын тухай хуулийн төсөл-Шинэчилсэн найруулга.docx",
+       "url": "https://lawforum.parliament.mn/files/29155/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хамт өргөн мэдүүлсэн хууль тогтоомжийн төсөл",
+       "name": "2. Хамт өргөн мэдүүлсэн хуулийн төсөл.docx",
+       "url": "https://lawforum.parliament.mn/files/29156/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Үзэл баримтлал",
+       "name": "5_ХББОСЯ_Үзэл_баримтлал_2026_12,16_сүүлийн_хуудас.docx",
+       "url": "https://lawforum.parliament.mn/files/29157/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "3. БТХ Товч танилцуулга 07-01.docx",
+       "url": "https://lawforum.parliament.mn/files/29158/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Танилцуулга",
+       "name": "4_БТХ_дэлгэрэнгүй_танилцуулга_06,30_2.docx",
+       "url": "https://lawforum.parliament.mn/files/29159/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "6_БтХ_ийн_Хэрэгжилтийн_үр_дагаварын_судалгаа.pdf",
+       "url": "https://lawforum.parliament.mn/files/29160/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль тогтоомжийн хэрэгцээ шаардлагын урьдчилан тандан судалгаа",
+       "name": "7_БАРИЛГЫН_ХУУЛИЙН_ТӨСЛИЙН_ҮР_НӨЛӨӨ_2026_06_10.pdf",
+       "url": "https://lawforum.parliament.mn/files/29161/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Зардлын тооцооны судалгаа",
+       "name": "8.Зардлын тооцоо.pdf",
+       "url": "https://lawforum.parliament.mn/files/29162/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "9_БТХ_Давхардал,_хийдлийн_судалгаа.pdf",
+       "url": "https://lawforum.parliament.mn/files/29163/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "10_БТХ_Дагалдан_гарах_дүрэм_журмуудын_шинжилгээ.docx",
+       "url": "https://lawforum.parliament.mn/files/29164/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "11.Хүний эрхийн комисс-2026,12,17.docx",
+       "url": "https://lawforum.parliament.mn/files/29165/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "12_Олон_нийтийн_хэлэлцүүлэг_тайлан.pdf",
+       "url": "https://lawforum.parliament.mn/files/29166/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "13_БТХ_веб_сайтаар_авсан_мэдээлэл.pdf",
+       "url": "https://lawforum.parliament.mn/files/29167/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Бусад",
+       "name": "14.Саналын товьёг-ААН, ИРГЭН, ТББ.docx",
+       "url": "https://lawforum.parliament.mn/files/29168/?d=1"
+      },
+      {
+       "category": "Өргөн мэдүүлэх -Хууль санаачлагчийн албан бичиг",
+       "name": "Албан бичгүүд.pdf",
+       "url": "https://lawforum.parliament.mn/files/29169/?d=1"
       }
      ]
     },
@@ -3548,9 +3642,9 @@
      ],
      "official": {
       "status": "passed",
-      "issue": "№43(1438)",
-      "issue_date": "2026-11-20",
-      "issue_url": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-no43-1438",
+      "issue": "№43",
+      "issue_date": null,
+      "issue_url": null,
       "doc_date": "2026-10-23",
       "ambiguous": true
      }
@@ -5612,9 +5706,9 @@
      ],
      "official": {
       "status": "passed",
-      "issue": "№43(1438)",
-      "issue_date": "2026-11-20",
-      "issue_url": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-no43-1438",
+      "issue": "№43",
+      "issue_date": null,
+      "issue_url": null,
       "doc_date": "2026-10-16",
       "ambiguous": true
      }
